@@ -1,0 +1,6092 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2026 n8n Consultant Guide</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #fff;
+            line-height: 1.5;
+            padding: 1%;
+            margin: 1%;
+        }
+        
+        .container {
+            max-width: 100%;
+            background: rgba(0, 0, 0, 0.3);
+            backdrop-filter: blur(10px);
+            border-radius: 8px;
+            padding: 1%;
+        }
+        
+        h1 {
+            font-size: 1.2rem;
+            color: #ffd700;
+            text-align: center;
+            margin: 1% 0;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        
+        h2 {
+            font-size: 1rem;
+            color: #ff6b6b;
+            margin: 2% 0 1% 0;
+            background: rgba(255,255,255,0.1);
+            padding: 1%;
+            border-left: 3px solid #ffd700;
+        }
+        
+        h3 {
+            font-size: 0.9rem;
+            color: #4ecdc4;
+            margin: 1.5% 0 1% 0;
+        }
+        
+        p, li {
+            font-size: 0.85rem;
+            margin: 1% 0;
+            color: #f0f0f0;
+        }
+        
+        ul {
+            margin-left: 4%;
+        }
+        
+        li {
+            margin: 0.5% 0;
+        }
+        
+        .phase {
+            background: rgba(255,255,255,0.05);
+            border-radius: 6px;
+            padding: 1%;
+            margin: 1% 0;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+        
+        .skill-tag {
+            display: inline-block;
+            background: #ff6b6b;
+            color: #fff;
+            padding: 0.3% 1%;
+            margin: 0.5% 0.5% 0.5% 0;
+            border-radius: 4px;
+            font-size: 0.75rem;
+            font-weight: bold;
+        }
+        
+        .price-tier {
+            background: linear-gradient(90deg, #00d2ff 0%, #3a7bd5 100%);
+            padding: 1%;
+            margin: 1% 0;
+            border-radius: 6px;
+            color: #fff;
+            font-weight: bold;
+        }
+        
+        .highlight {
+            background: rgba(255, 215, 0, 0.2);
+            padding: 1%;
+            border-left: 3px solid #ffd700;
+            margin: 1% 0;
+        }
+        
+        .nav {
+            position: sticky;
+            top: 0;
+            background: rgba(0,0,0,0.8);
+            backdrop-filter: blur(10px);
+            padding: 1%;
+            margin: 0 -1% 2% -1%;
+            display: flex;
+            gap: 1%;
+            overflow-x: auto;
+            z-index: 100;
+        }
+        
+        .nav a {
+            color: #ffd700;
+            text-decoration: none;
+            font-size: 0.75rem;
+            white-space: nowrap;
+            padding: 0.5% 1%;
+            background: rgba(255,255,255,0.1);
+            border-radius: 4px;
+        }
+        
+        .code {
+            background: #1e1e1e;
+            color: #4ec9b0;
+            padding: 1%;
+            border-radius: 4px;
+            font-family: 'Courier New', monospace;
+            font-size: 0.75rem;
+            overflow-x: auto;
+            margin: 1% 0;
+        }
+        
+        .warning {
+            background: rgba(255, 107, 107, 0.2);
+            border-left: 3px solid #ff6b6b;
+            padding: 1%;
+            margin: 1% 0;
+        }
+        
+        .success {
+            background: rgba(78, 205, 196, 0.2);
+            border-left: 3px solid #4ecdc4;
+            padding: 1%;
+            margin: 1% 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 2026 n8n Consultant Guide</h1>
+        
+        <nav class="nav">
+            <a href="#start">Start</a>
+            <a href="#skills">Skills</a>
+            <a href="#pricing">Pricing</a>
+            <a href="#clients">Clients</a>
+            <a href="#roadmap">Roadmap</a>
+            <a href="#business">Business</a>
+            <a href="#career">Career</a>
+            <a href="#automations">Automations</a>
+            <a href="#client-success">Client Success</a>
+            <a href="#technical">Technical</a>
+            <a href="#reference">Reference</a>
+            <a href="#tips">Pro Tips</a>
+        </nav>
+
+        <section id="start">
+            <h2>What is n8n?</h2>
+            <p>n8n is a powerful, open-source workflow automation platform that connects apps and automates repetitive tasks. As a consultant, you help businesses save time and money.</p>
+            
+            <div class="highlight">
+                <strong>Market Demand 2026:</strong> Automation consultants are charging $100-300/hr. Businesses need help integrating AI, APIs, and legacy systems.
+            </div>
+        </section>
+
+        <section id="skills">
+            <h2>Core Skills Required</h2>
+            
+            <div class="phase">
+                <h3>Phase 1: Foundations (Month 1-2)</h3>
+                <ul>
+                    <li><strong>n8n Basics:</strong> Install self-hosted or cloud, understand nodes, triggers, webhooks</li>
+                    <li><strong>API Fundamentals:</strong> REST, JSON, authentication (OAuth, API keys)</li>
+                    <li><strong>JavaScript Basics:</strong> Functions, expressions in n8n code nodes</li>
+                    <li><strong>Database Essentials:</strong> PostgreSQL, MySQL, MongoDB basics</li>
+                </ul>
+                <div class="code">// Example n8n expression
+{{ $json.email.toLowerCase().trim() }}</div>
+            </div>
+
+            <div class="phase">
+                <h3>Phase 2: Intermediate (Month 3-4)</h3>
+                <ul>
+                    <li><strong>Complex Workflows:</strong> Error handling, loops, conditional logic</li>
+                    <li><strong>AI Integration:</strong> OpenAI, Claude, LangChain, vector databases</li>
+                    <li><strong>CRM/ERP:</strong> Salesforce, HubSpot, Airtable, Notion integrations</li>
+                    <li><strong>Data Transformation:</strong> ETL processes, data cleaning, formatting</li>
+                    <li><strong>Webhook Management:</strong> Security, validation, testing</li>
+                </ul>
+            </div>
+
+            <div class="phase">
+                <h3>Phase 3: Advanced (Month 5-6)</h3>
+                <ul>
+                    <li><strong>Custom Nodes:</strong> Build proprietary integrations</li>
+                    <li><strong>Self-Hosting:</strong> Docker, Kubernetes, cloud deployment (AWS, GCP, Azure)</li>
+                    <li><strong>Security:</strong> Credentials management, encryption, compliance</li>
+                    <li><strong>Performance:</strong> Optimize workflows, queue management, scaling</li>
+                    <li><strong>Documentation:</strong> Technical writing, workflow documentation</li>
+                </ul>
+            </div>
+
+            <h3>Essential Tools Stack</h3>
+            <span class="skill-tag">n8n</span>
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">API Testing</span>
+            <span class="skill-tag">Docker</span>
+            <span class="skill-tag">Git</span>
+            <span class="skill-tag">PostgreSQL</span>
+            <span class="skill-tag">AI APIs</span>
+            <span class="skill-tag">Webhooks</span>
+        </section>
+
+        <section id="pricing">
+            <h2>Pricing Strategy 2026</h2>
+            
+            <div class="price-tier">
+                <strong>Beginner (0-6 months):</strong> $50-80/hr or $500-1,500/project
+            </div>
+            <p>Simple automations: Email workflows, form submissions, basic CRM sync</p>
+            
+            <div class="price-tier">
+                <strong>Intermediate (6-12 months):</strong> $80-150/hr or $2,000-5,000/project
+            </div>
+            <p>AI integrations, multi-app workflows, data migrations, custom dashboards</p>
+            
+            <div class="price-tier">
+                <strong>Advanced (1+ years):</strong> $150-300/hr or $5,000-20,000+/project
+            </div>
+            <p>Enterprise solutions, custom nodes, scalable infrastructure, compliance</p>
+
+            <div class="success">
+                <strong>Retainer Model:</strong> $2,000-10,000/month for ongoing maintenance and optimization. More stable income.
+            </div>
+        </section>
+
+        <section id="clients">
+            <h2>Finding Clients</h2>
+            
+            <h3>Where to Find Work</h3>
+            <ul>
+                <li><strong>Upwork/Freelancer:</strong> Filter for "n8n", "automation", "workflow"</li>
+                <li><strong>n8n Community Forum:</strong> Help users, showcase expertise</li>
+                <li><strong>LinkedIn:</strong> Post case studies, automation tips</li>
+                <li><strong>Cold Outreach:</strong> Target SMBs with manual processes</li>
+                <li><strong>Agency Partners:</strong> White-label for marketing/dev agencies</li>
+                <li><strong>Reddit/Discord:</strong> r/automation, r/nocode communities</li>
+            </ul>
+
+            <h3>Industries That Need Automation</h3>
+            <ul>
+                <li>E-commerce (inventory, orders, customer service)</li>
+                <li>Marketing agencies (lead gen, reporting, social media)</li>
+                <li>Real estate (lead management, document processing)</li>
+                <li>Healthcare (appointment reminders, data entry)</li>
+                <li>Finance (invoice processing, reporting, reconciliation)</li>
+                <li>SaaS companies (onboarding, customer success workflows)</li>
+            </ul>
+        </section>
+
+        <section id="roadmap">
+            <h2>6-Month Roadmap to First Client</h2>
+            
+            <div class="phase">
+                <h3>Month 1: Learn & Build</h3>
+                <ul>
+                    <li>Complete n8n official tutorials</li>
+                    <li>Build 5 sample workflows (email, CRM, data sync, AI chatbot, scraper)</li>
+                    <li>Set up self-hosted n8n instance</li>
+                    <li>Join n8n community forum</li>
+                </ul>
+            </div>
+
+            <div class="phase">
+                <h3>Month 2: Portfolio</h3>
+                <ul>
+                    <li>Create GitHub repo with workflow templates</li>
+                    <li>Build personal website showcasing projects</li>
+                    <li>Write 2-3 blog posts on automation use cases</li>
+                    <li>Record 1-2 demo videos</li>
+                </ul>
+            </div>
+
+            <div class="phase">
+                <h3>Month 3-4: Marketing</h3>
+                <ul>
+                    <li>Create Upwork/Fiverr profiles</li>
+                    <li>Offer free workflow audits to 5 businesses</li>
+                    <li>Join LinkedIn automation groups</li>
+                    <li>Post weekly tips on LinkedIn/Twitter</li>
+                    <li>Aim for first paid project ($500-1,000)</li>
+                </ul>
+            </div>
+
+            <div class="phase">
+                <h3>Month 5-6: Scale</h3>
+                <ul>
+                    <li>Deliver 3-5 paid projects</li>
+                    <li>Collect testimonials and case studies</li>
+                    <li>Raise rates based on results</li>
+                    <li>Build reusable workflow templates</li>
+                    <li>Consider niche specialization (AI, e-commerce, etc.)</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="business">
+            <h2>Business Guides</h2>
+            
+            <h3>Client Onboarding Checklist</h3>
+            <div class="phase">
+                <strong>Pre-Discovery (Before Call)</strong>
+                <ul>
+                    <li>Research company website, LinkedIn, industry</li>
+                    <li>Identify obvious automation opportunities</li>
+                    <li>Prepare relevant case studies</li>
+                    <li>Send meeting agenda 24hrs ahead</li>
+                </ul>
+            </div>
+
+            <div class="phase">
+                <strong>Discovery Call Questions</strong>
+                <div class="code">CURRENT STATE:
+• What tasks take the most time each week?
+• Which apps/tools do you use daily?
+• Where do you manually copy/paste data?
+• What reports do you create regularly?
+• What triggers your workflows? (emails, forms, times)
+
+PAIN POINTS:
+• What breaks or causes errors frequently?
+• Where do you lose data or make mistakes?
+• What keeps you working late?
+• What would you automate if you could?
+
+TECHNICAL ENVIRONMENT:
+• Self-hosted or cloud preference?
+• Security/compliance requirements?
+• Who manages your tech stack?
+• Budget range for this project?
+
+SUCCESS METRICS:
+• How much time should this save per week?
+• What's your timeline/deadline?
+• How will you measure ROI?
+• Who needs to approve this?</div>
+            </div>
+
+            <div class="phase">
+                <strong>Scoping Template</strong>
+                <div class="code">PROJECT SCOPE DOCUMENT
+
+CLIENT: [Company Name]
+DATE: [Date]
+CONSULTANT: [Your Name]
+
+OBJECTIVES:
+1. [Primary goal - e.g., Automate lead routing]
+2. [Secondary goal - e.g., Daily Slack reports]
+3. [Tertiary goal - e.g., Error monitoring]
+
+IN SCOPE:
+✓ Build workflows for X, Y, Z
+✓ Integrate with [App A], [App B], [App C]
+✓ 2 rounds of revisions
+✓ Documentation and training video
+✓ 30 days post-launch support
+
+OUT OF SCOPE:
+✗ Custom app development
+✗ Data migration from legacy systems
+✗ Ongoing maintenance (quoted separately)
+✗ Third-party API costs
+
+DELIVERABLES:
+1. [X] workflow automation
+2. Technical documentation (PDF)
+3. 15-min training video
+4. Credentials setup guide
+
+TIMELINE: [X] weeks
+Week 1-2: Build & test
+Week 3: Client review & revisions
+Week 4: Deploy & training
+
+INVESTMENT: $[Amount]
+Payment: 50% upfront, 50% on completion
+
+ASSUMPTIONS:
+• Client provides API keys/access within 3 days
+• Apps have documented APIs
+• No major scope changes mid-project</div>
+            </div>
+
+            <div class="phase">
+                <strong>Proposal Structure (Win Rate Booster)</strong>
+                <ol>
+                    <li><strong>Problem Summary:</strong> Restate their pain in their words</li>
+                    <li><strong>Proposed Solution:</strong> High-level approach (no tech jargon)</li>
+                    <li><strong>Expected Outcomes:</strong> Time saved, errors reduced, money saved</li>
+                    <li><strong>How It Works:</strong> Simple 3-step process diagram</li>
+                    <li><strong>Deliverables:</strong> Exact files/access they'll receive</li>
+                    <li><strong>Timeline:</strong> Week-by-week milestones</li>
+                    <li><strong>Investment:</strong> Price with payment terms</li>
+                    <li><strong>Next Steps:</strong> Clear CTA (sign & schedule kickoff)</li>
+                    <li><strong>About You:</strong> Brief credibility (testimonials, similar projects)</li>
+                </ol>
+            </div>
+
+            <h3>Project Templates & Deliverables</h3>
+            
+            <div class="phase">
+                <strong>Simple Contract Template</strong>
+                <div class="code">n8n AUTOMATION CONSULTING AGREEMENT
+
+This agreement is between:
+CONSULTANT: [Your Name/Company]
+CLIENT: [Client Name/Company]
+DATE: [Start Date]
+
+SERVICES:
+[Consultant] will provide workflow automation services
+as outlined in attached Scope of Work document.
+
+DELIVERABLES:
+• [List specific workflows]
+• Documentation (PDF format)
+• Training materials
+
+TIMELINE: [X] weeks from project kickoff
+FEES: $[Amount] USD
+PAYMENT: 50% ($[X]) due at signing
+         50% ($[X]) due at completion
+
+TERMS:
+• Revisions: 2 rounds included, $[X]/hr after
+• Support: 30 days email support included
+• Ownership: Client owns workflows, consultant retains
+  right to showcase anonymized case study
+• Cancellation: 50% refund if cancelled before Week 2
+• APIs: Client responsible for third-party API costs
+
+SIGNATURES:
+Consultant: _________________ Date: _______
+Client: ____________________ Date: _______</div>
+            </div>
+
+            <div class="phase">
+                <strong>Invoice Template</strong>
+                <div class="code">INVOICE #[Number]
+
+FROM:
+[Your Name]
+[Address]
+[Email] | [Phone]
+
+TO:
+[Client Name]
+[Company]
+[Address]
+
+DATE: [Issue Date]
+DUE: [Due Date - Net 15 or Net 30]
+
+SERVICES:
+───────────────────────────────────────────
+n8n Workflow Automation - [Project Name]
+Phase: [Milestone/Final Payment]
+                                    $[Amount]
+───────────────────────────────────────────
+SUBTOTAL:                           $[Amount]
+TAX (if applicable):                $[Amount]
+───────────────────────────────────────────
+TOTAL DUE:                          $[Amount]
+
+PAYMENT METHODS:
+• Bank Transfer: [Account Details]
+• PayPal: [Email]
+• Stripe Invoice: [Link]
+
+TERMS: Payment due within [X] days
+Late fee: 2% per month on overdue balance
+
+THANK YOU FOR YOUR BUSINESS!</div>
+            </div>
+
+            <div class="phase">
+                <strong>Handoff Documentation Template</strong>
+                <div class="code">n8n WORKFLOW DOCUMENTATION
+Project: [Name]
+Client: [Company]
+Date: [Handoff Date]
+
+═══════════════════════════════════════════
+
+OVERVIEW:
+[2-3 sentence summary of what this workflow does]
+
+WORKFLOWS DELIVERED:
+1. [Workflow Name 1] - [Purpose]
+2. [Workflow Name 2] - [Purpose]
+
+═══════════════════════════════════════════
+
+WORKFLOW #1: [NAME]
+───────────────────────────────────────────
+TRIGGER: [What starts this workflow]
+FREQUENCY: [Schedule or event-based]
+APPS CONNECTED: [List integrations]
+
+STEP-BY-STEP:
+1. [Node name] - [What it does]
+2. [Node name] - [What it does]
+3. [Node name] - [What it does]
+
+ERROR HANDLING:
+• If [X] fails → [Y happens]
+• Notifications sent to: [Email/Slack]
+
+CREDENTIALS USED:
+• [App Name]: [Which account - DO NOT include passwords]
+
+TESTING:
+To test manually: Click "Execute Workflow" button
+Expected result: [What should happen]
+
+═══════════════════════════════════════════
+
+MAINTENANCE:
+• Check error logs weekly in n8n UI
+• Update API keys if apps disconnect
+• Monitor execution history for failures
+
+SUPPORT:
+Email: [Your email] - 30 days included
+After 30 days: $[X]/hr or $[X]/month retainer
+
+ACCESS:
+n8n URL: [URL]
+Login: [Username] - password sent separately
+Executions: View → Executions tab
+
+TRAINING VIDEO: [Link to Loom/YouTube]</div>
+            </div>
+
+            <h3>Workflow Audit Framework</h3>
+            
+            <div class="success">
+                <strong>How to Conduct a Workflow Audit (Land $5K+ Projects)</strong><br>
+                Offer free 30-min audits to prospects. Identify 5-10 automation opportunities, present ROI report, convert to paid project.
+            </div>
+
+            <div class="phase">
+                <strong>Audit Process (30-Minute Call)</strong>
+                <ol>
+                    <li><strong>Screen Share:</strong> Watch them do 1-2 daily tasks</li>
+                    <li><strong>Map Their Stack:</strong> List all apps/tools they use</li>
+                    <li><strong>Identify Gaps:</strong> Where do they switch between apps?</li>
+                    <li><strong>Calculate Time Waste:</strong> How long does task X take daily?</li>
+                    <li><strong>Find Quick Wins:</strong> What could be automated in 1 week?</li>
+                </ol>
+            </div>
+
+            <div class="phase">
+                <strong>Automation Opportunity Scorecard</strong>
+                <div class="code">PROCESS: [Name of task]
+───────────────────────────────────────────
+FREQUENCY:        [ ] Daily  [ ] Weekly  [ ] Monthly
+TIME PER INSTANCE: [X] minutes
+TOTAL HOURS/MONTH: [Y] hours
+HOURLY RATE:       $[Z]
+MONTHLY COST:      $[Y × Z]
+
+AUTOMATION DIFFICULTY:
+[ ] Easy (1 week) - $500-1,500
+[ ] Medium (2-3 weeks) - $2,000-4,000  
+[ ] Hard (1+ month) - $5,000+
+
+ROI CALCULATION:
+Monthly savings: $[Monthly cost]
+Automation cost: $[Your quote]
+Payback period:  [X] months
+Year 1 savings:  $[Savings - Cost]
+
+PRIORITY SCORE: [1-10]
+(10 = high frequency, low difficulty, big savings)</div>
+            </div>
+
+            <div class="phase">
+                <strong>Common Automation Opportunities to Look For</strong>
+                <ul>
+                    <li><strong>Data Entry:</strong> Copying from emails → CRM/spreadsheet</li>
+                    <li><strong>Reporting:</strong> Pulling data from multiple dashboards</li>
+                    <li><strong>Notifications:</strong> Manual Slack/email updates</li>
+                    <li><strong>File Processing:</strong> Downloading, renaming, uploading files</li>
+                    <li><strong>Lead Routing:</strong> Assigning leads based on criteria</li>
+                    <li><strong>Invoice/Payment:</strong> Manual invoice creation and sending</li>
+                    <li><strong>Social Media:</strong> Cross-posting content manually</li>
+                    <li><strong>Customer Onboarding:</strong> Welcome sequences, account setup</li>
+                    <li><strong>Inventory Sync:</strong> Updating stock across platforms</li>
+                    <li><strong>Meeting Scheduling:</strong> Back-and-forth emails for calendar</li>
+                </ul>
+            </div>
+
+            <div class="phase">
+                <strong>Audit Report Template (Send After Call)</strong>
+                <div class="code">WORKFLOW AUTOMATION AUDIT REPORT
+
+CLIENT: [Company Name]
+AUDIT DATE: [Date]
+PREPARED BY: [Your Name]
+
+═══════════════════════════════════════════
+EXECUTIVE SUMMARY
+═══════════════════════════════════════════
+
+Total time wasted on manual tasks: [X] hours/week
+Estimated monthly labor cost: $[Y]
+Automation potential: [X] workflows
+Projected annual savings: $[Z]
+
+═══════════════════════════════════════════
+OPPORTUNITIES IDENTIFIED
+═══════════════════════════════════════════
+
+PRIORITY 1: [Process Name]
+Current process: [Description]
+Time spent: [X hrs/week]
+Automation solution: [Brief description]
+Estimated cost: $[Amount]
+ROI timeline: [X] months
+Annual savings: $[Amount]
+
+PRIORITY 2: [Process Name]
+[Same format as above]
+
+PRIORITY 3: [Process Name]
+[Same format as above]
+
+═══════════════════════════════════════════
+RECOMMENDED ROADMAP
+═══════════════════════════════════════════
+
+PHASE 1 (Month 1): [Quick wins - $X]
+• [Workflow 1]
+• [Workflow 2]
+
+PHASE 2 (Month 2-3): [Medium complexity - $X]
+• [Workflow 3]
+• [Workflow 4]
+
+PHASE 3 (Month 4+): [Advanced - $X]
+• [Workflow 5]
+
+TOTAL INVESTMENT: $[X]
+YEAR 1 NET SAVINGS: $[Savings - Investment]
+
+═══════════════════════════════════════════
+NEXT STEPS
+═══════════════════════════════════════════
+
+1. Review this report
+2. Schedule 15-min call to discuss priorities
+3. Select Phase 1 workflows to begin
+4. Kickoff within [X] days
+
+Questions? Reply to this email or call [Phone]</div>
+            </div>
+
+            <div class="warning">
+                <strong>Audit Mistakes to Avoid:</strong><br>
+                ❌ Don't overwhelm with 20+ opportunities<br>
+                ❌ Don't use technical jargon (nodes, webhooks, JSON)<br>
+                ❌ Don't give away the exact solution (save for paid work)<br>
+                ✅ Focus on 3-5 high-impact, easy wins<br>
+                ✅ Speak in ROI and time savings<br>
+                ✅ Create urgency with competitive angle
+            </div>
+
+            <div class="highlight">
+                <strong>Audit-to-Close Conversion Script:</strong><br>
+                "Based on what I saw, you're spending about 15 hours per week on tasks that could run automatically. At your team's hourly rate, that's $3,000/month in labor cost. I can build the top 3 workflows for $4,500 - you'd break even in 6 weeks and save $31,500 in year one. Want to start with Phase 1 next week?"
+            </div>
+        </section>
+
+        <section id="career">
+            <h2>Career Development</h2>
+            
+            <h3>Building Your Brand</h3>
+            
+            <div class="phase">
+                <strong>Portfolio Structure (Critical for First Clients)</strong>
+                <div class="code">YOUR PORTFOLIO WEBSITE SECTIONS:
+
+1. HERO
+   Headline: "I automate [X] for [Y] companies"
+   Example: "I automate sales workflows for B2B SaaS companies"
+   CTA: "Book Free Workflow Audit"
+
+2. RESULTS (Above the Fold)
+   • "Saved Client X 20 hours/week"
+   • "Reduced data errors by 95%"
+   • "ROI: $50K saved in first year"
+
+3. CASE STUDIES (3-5 projects)
+   Template per case study:
+   ────────────────────────────
+   CLIENT: [Industry - e.g., E-commerce Co.]
+   CHALLENGE: [Their pain point]
+   SOLUTION: [What you built - high level]
+   TECH STACK: n8n + [Apps integrated]
+   RESULTS: 
+   • Time saved: [X hrs/week]
+   • Cost saved: $[Y]/year
+   • Error reduction: [Z]%
+   
+   [Screenshot of workflow - blur sensitive data]
+   [Client testimonial quote]
+   ────────────────────────────
+
+4. SERVICES & PRICING
+   • Workflow Audit - $0 (30 min)
+   • Single Workflow - Starting at $1,500
+   • Multi-Workflow Package - $5,000-15,000
+   • Monthly Retainer - $2,000-8,000/month
+
+5. ABOUT
+   • Your automation philosophy
+   • Why you specialize in n8n
+   • Certifications/experience
+   • Photo (builds trust)
+
+6. CONTACT
+   • Calendly link for audits
+   • Email, LinkedIn
+   • Response time promise</div>
+            </div>
+
+            <div class="phase">
+                <strong>Case Study Template (Detailed)</strong>
+                <div class="code">═══════════════════════════════════════════
+CASE STUDY: [Catchy Title]
+═══════════════════════════════════════════
+
+CLIENT PROFILE:
+Industry: [E-commerce/SaaS/Agency/etc.]
+Size: [Employees, revenue range]
+Location: [City/Remote]
+
+THE CHALLENGE:
+[Client's name/company] was struggling with:
+• [Specific pain point 1 with numbers]
+• [Specific pain point 2 with numbers]
+• [Impact on business - revenue, time, errors]
+
+"[Direct quote from client about their frustration]"
+- [Client Name, Title]
+
+THE SOLUTION:
+I designed a custom n8n automation system that:
+
+1. [Workflow Name 1]
+   → Integrated: [App A] + [App B] + [App C]
+   → Automated: [Specific process]
+   → Frequency: [X times per day/week]
+
+2. [Workflow Name 2]
+   → Integrated: [Apps]
+   → Automated: [Specific process]
+   → Trigger: [What starts it]
+
+3. [Workflow Name 3]
+   → [Description]
+
+TECHNICAL HIGHLIGHTS:
+• Error handling with automatic retries
+• Slack notifications for failures
+• Data validation and formatting
+• Secure credential management
+
+PROJECT TIMELINE: [X] weeks
+INVESTMENT: $[Amount range]
+
+THE RESULTS:
+✓ Time Saved: [X] hours per week ([Y] hrs/year)
+✓ Cost Savings: $[Z] annually in labor costs
+✓ Error Reduction: [X]% fewer mistakes
+✓ ROI: [X]% (paid for itself in [Y] months)
+✓ Scalability: Now handles [X]x more volume
+
+"[Testimonial quote about working with you 
+and the business impact]"
+- [Client Name, Title]
+
+[Screenshot of workflow diagram]
+[Before/After comparison chart]
+
+INTERESTED IN SIMILAR RESULTS?
+[CTA Button: Book Free Workflow Audit]</div>
+            </div>
+
+            <div class="phase">
+                <strong>Content Marketing Calendar (LinkedIn/Twitter)</strong>
+                <div class="code">WEEK 1 - MONDAY: Workflow Tip
+"3 n8n nodes that save me 10 hrs/week:
+1. HTTP Request - API integrations
+2. Code - custom data transformations  
+3. Schedule Trigger - automated reports
+Which one should I deep-dive next?"
+
+WEEK 1 - WEDNESDAY: Mini Case Study
+"Just automated invoice processing for a client.
+Before: 2 hours/day manual data entry
+After: 100% automated, zero errors
+Tools: n8n + Stripe + QuickBooks + Slack
+ROI: 520 hours saved per year"
+
+WEEK 1 - FRIDAY: Valuable Insight
+"Most businesses waste 15-20 hrs/week on tasks 
+that could run automatically. Here's how to 
+identify them: [Link to blog post]"
+
+────────────────────────────────────────
+
+WEEK 2 - MONDAY: Poll/Engagement
+"What's your biggest automation challenge?
+🔴 Don't know where to start
+🟡 Apps don't integrate well
+🟢 Too expensive to hire developers
+🔵 Security/compliance concerns"
+
+WEEK 2 - WEDNESDAY: Tutorial
+"How to connect [App A] to [App B] in n8n:
+[Step 1 screenshot]
+[Step 2 screenshot]
+[Step 3 screenshot]
+Free workflow template: [Link]"
+
+WEEK 2 - FRIDAY: Success Story
+"Client update: Their automated lead routing 
+now processes 500+ leads/week with 99.8% 
+accuracy. Before n8n? They hired 2 VAs.
+Savings: $4,800/month. Setup cost: $3,500.
+This is why automation wins."
+
+────────────────────────────────────────
+
+MONTHLY THEMES:
+• Week 1: Educational (tips, tutorials)
+• Week 2: Results (case studies, ROI)
+• Week 3: Industry trends (AI, no-code)
+• Week 4: Personal brand (journey, lessons)</div>
+            </div>
+
+            <div class="phase">
+                <strong>Blog Post Templates (SEO Traffic)</strong>
+                <div class="code">TEMPLATE 1: "How to Automate [X] with n8n"
+──────────────────────────────────────────
+Introduction: Why this automation matters
+The Manual Process: Current pain points
+The Automated Solution: Step-by-step guide
+  → Screenshot of workflow
+  → Node-by-node explanation
+  → Code snippets
+Results You Can Expect: Time/cost savings
+Common Issues & Solutions: Troubleshooting
+Download Template: [Link to workflow JSON]
+Need Help?: [CTA to your services]
+
+KEYWORDS: "automate [X] n8n", "n8n [X] integration"
+
+────────────────────────────────────────
+
+TEMPLATE 2: "[Industry] Automation Guide"
+──────────────────────────────────────────
+The [Industry] Automation Problem
+5 Workflows Every [Industry] Business Needs:
+  1. [Workflow name] - [Problem it solves]
+  2. [Workflow name] - [Problem it solves]
+  3-5. [Continue...]
+Why n8n is Perfect for [Industry]
+Real Client Results: [Mini case study]
+Getting Started: [Your free audit offer]
+
+KEYWORDS: "[Industry] automation", "n8n for [industry]"
+
+────────────────────────────────────────
+
+TEMPLATE 3: "n8n vs [Competitor]"
+──────────────────────────────────────────
+Feature Comparison Table
+Pricing Breakdown
+When to Use n8n vs [Alternative]
+Migration Guide: [Alt] → n8n
+My Recommendation: [Honest assessment]
+
+KEYWORDS: "n8n vs zapier", "n8n vs make"</div>
+            </div>
+
+            <div class="success">
+                <strong>Video Content Strategy (YouTube/Loom)</strong><br>
+                • Workflow build timelapses (5-10 min)<br>
+                • "Fix common n8n errors" tutorials<br>
+                • Client testimonial interviews<br>
+                • Live workflow audits (with permission)<br>
+                • "Build with me" coding sessions
+            </div>
+
+            <h3>Niche Specializations</h3>
+            
+            <div class="warning">
+                <strong>Why Niche Down?</strong><br>
+                Generalist: "I automate workflows" - competes with 1000s<br>
+                Specialist: "I automate sales ops for B2B SaaS" - competes with 10s<br>
+                Specialists charge 2-3x more and close deals faster.
+            </div>
+
+            <div class="phase">
+                <strong>E-commerce Automation Specialist</strong>
+                <div class="code">TARGET CLIENTS:
+• Shopify/WooCommerce stores ($500K-$5M revenue)
+• Multi-channel sellers (Amazon, eBay, Etsy)
+• Dropshipping operations
+
+CORE WORKFLOWS:
+1. Inventory Sync Across Platforms
+   → Shopify ↔ Amazon ↔ WooCommerce
+   → Real-time stock updates
+   → Low stock alerts to Slack
+
+2. Order Processing & Fulfillment
+   → New order → Shipstation → Tracking email
+   → Automated supplier orders for dropship
+   → Return/refund workflows
+
+3. Customer Service Automation
+   → Support ticket creation from emails
+   → Order status auto-responses
+   → Review request sequences
+
+4. Marketing Automation
+   → Abandoned cart recovery
+   → Post-purchase upsell sequences
+   → Customer segmentation for email
+
+5. Analytics & Reporting
+   → Daily sales summary to Slack
+   → Inventory aging reports
+   → Profit margin calculations
+
+TECH STACK EXPERTISE:
+n8n + Shopify + WooCommerce + Amazon SP-API +
+Klaviyo + Gorgias + Shipstation + Google Sheets
+
+PRICING: $3,000-12,000 per project
+RETAINER: $1,500-5,000/month for maintenance
+
+MARKETING ANGLE:
+"I help e-commerce stores scale past $1M without 
+hiring a full operations team. My automation 
+systems handle inventory, orders, and customer 
+service 24/7."</div>
+            </div>
+
+            <div class="phase">
+                <strong>Marketing Agency Automation Specialist</strong>
+                <div class="code">TARGET CLIENTS:
+• Digital marketing agencies (5-50 employees)
+• Social media management companies
+• PPC/SEO agencies
+
+CORE WORKFLOWS:
+1. Client Reporting Automation
+   → Pull data: GA4, Facebook Ads, Google Ads
+   → Generate reports in Google Slides/Docs
+   → Auto-email clients monthly
+   → Slack notifications for anomalies
+
+2. Lead Generation & Qualification
+   → Form submissions → CRM enrichment
+   → Lead scoring based on criteria
+   → Auto-assign to sales reps
+   → Follow-up sequences
+
+3. Social Media Management
+   → Content calendar → multi-platform posting
+   → Comment monitoring & alerts
+   → Engagement analytics
+   → Competitor tracking
+
+4. Client Onboarding
+   → Contract signed → onboarding sequence
+   → Asset collection forms
+   → Access provisioning
+   → Kickoff meeting scheduling
+
+5. Internal Operations
+   → Timesheet reminders
+   → Invoice generation
+   → Project status updates
+   → Team capacity tracking
+
+TECH STACK EXPERTISE:
+n8n + HubSpot + Google Analytics + Meta API +
+Google Ads API + Airtable + Slack + Notion
+
+PRICING: $5,000-20,000 per project
+RETAINER: $3,000-8,000/month
+
+MARKETING ANGLE:
+"I automate reporting and ops for marketing 
+agencies, freeing up 20+ hours/week to focus 
+on client strategy instead of data entry."</div>
+            </div>
+
+            <div class="phase">
+                <strong>Real Estate Automation Specialist</strong>
+                <div class="code">TARGET CLIENTS:
+• Real estate brokerages
+• Property management companies
+• Individual high-volume agents
+
+CORE WORKFLOWS:
+1. Lead Management
+   → Zillow/Realtor.com leads → CRM
+   → Auto-assign based on location/price
+   → Drip campaigns for nurturing
+   → Follow-up task creation
+
+2. Transaction Coordination
+   → New listing → checklist creation
+   → Document collection & storage
+   → Milestone reminders (inspection, appraisal)
+   → Commission calculations
+
+3. Marketing Automation
+   → New listing → social media posts
+   → Just listed/sold postcards
+   → Open house RSVP management
+   → Virtual tour distribution
+
+4. Property Management
+   → Maintenance requests → vendor assignment
+   → Rent payment reminders
+   → Lease renewal automation
+   → Tenant screening workflows
+
+TECH STACK EXPERTISE:
+n8n + Follow Up Boss + Dotloop + DocuSign +
+MLS APIs + Zillow API + Mailchimp
+
+PRICING: $2,500-10,000 per project
+RETAINER: $1,000-4,000/month
+
+MARKETING ANGLE:
+"I help realtors close more deals by automating 
+lead follow-up and transaction paperwork."</div>
+            </div>
+
+            <div class="phase">
+                <strong>AI Integration Specialist (Hot in 2026)</strong>
+                <div class="code">TARGET CLIENTS:
+• SaaS companies adding AI features
+• Enterprises exploring AI assistants
+• Agencies offering AI services to clients
+
+CORE WORKFLOWS:
+1. AI Customer Support
+   → Email/chat → Claude/GPT → draft response
+   → Ticket categorization & routing
+   → Knowledge base integration (RAG)
+   → Escalation to humans when needed
+
+2. Content Generation Pipelines
+   → Topic input → research → outline → draft
+   → SEO optimization
+   → Multi-platform formatting
+   → Publishing automation
+
+3. Data Processing with AI
+   → Document extraction (invoices, contracts)
+   → Sentiment analysis on reviews
+   → Meeting transcription → action items
+   → Email classification & summarization
+
+4. AI-Powered Lead Qualification
+   → Form submission → AI analysis
+   → Lead scoring with reasoning
+   → Personalized outreach generation
+   → CRM enrichment with AI research
+
+TECH STACK EXPERTISE:
+n8n + OpenAI API + Anthropic Claude + LangChain +
+Pinecone/Weaviate + Whisper + GPT-4 Vision
+
+PRICING: $8,000-30,000 per project
+RETAINER: $5,000-15,000/month
+
+MARKETING ANGLE:
+"I build production-ready AI automation systems 
+using n8n, helping companies deploy AI features 
+10x faster than custom development."</div>
+            </div>
+
+            <div class="highlight">
+                <strong>How to Choose Your Niche:</strong><br>
+                1. Which industry do you already know?<br>
+                2. Where do you see obvious automation gaps?<br>
+                3. Which niche pays well ($3K+ avg project)?<br>
+                4. Can you reach them easily? (LinkedIn, forums, events)<br>
+                5. Is there repeat business potential?
+            </div>
+
+            <h3>Scaling Your Consulting</h3>
+            
+            <div class="phase">
+                <strong>From Solo to Team (Revenue Milestones)</strong>
+                <div class="code">$0-50K/YEAR - SOLO LEARNING PHASE
+Focus: Build skills, portfolio, first 5-10 clients
+Time: Full projects yourself
+Rate: $50-100/hr
+
+$50K-100K/YEAR - SOLO OPTIMIZATION
+Focus: Raise rates, streamline delivery
+Strategy: Reusable templates, better scoping
+Rate: $100-150/hr
+Workweek: 25-30 billable hours
+
+$100K-200K/YEAR - LEVERAGE POINT
+Focus: Outsource or productize
+Options:
+  A) Hire VA for admin/testing ($15-25/hr)
+  B) Partner with junior n8n dev (50/50 split)
+  C) Create productized services
+Rate: $150-200/hr
+Workweek: 20-25 billable hours + management
+
+$200K-500K/YEAR - AGENCY MODEL
+Focus: Build team, systematize delivery
+Team Structure:
+  • You: Sales, strategy, complex builds
+  • 2-3 Developers: Execution ($40-80/hr cost)
+  • 1 Project Manager: Client communication
+  • 1 Marketing person: Content, leads
+Margin: 40-60% on team hours
+Your Rate: $200-300/hr
+
+$500K+ - PRODUCTIZED/SAAS MODEL
+Focus: Automation-as-a-service or training
+Options:
+  A) Monthly retainers for niche (10-20 clients)
+  B) Workflow marketplace (sell templates)
+  C) n8n training program/course
+  D) White-label automation service
+  E) Hybrid consulting + SaaS product</div>
+            </div>
+
+            <div class="phase">
+                <strong>Hiring Your First Team Member</strong>
+                <div class="code">WHEN TO HIRE:
+✓ You're turning away work
+✓ Consistently billing 30+ hrs/week
+✓ Making $10K+/month for 3+ months
+✓ Spending >10 hrs/week on admin work
+
+FIRST HIRE OPTIONS:
+
+OPTION 1: Virtual Assistant ($15-25/hr)
+Tasks:
+• Schedule client calls
+• Send proposals/invoices
+• Basic workflow testing
+• Documentation cleanup
+• Email management
+Where: Upwork, Onlinejobs.ph
+
+OPTION 2: Junior n8n Developer ($25-50/hr)
+Tasks:
+• Build workflows from your specs
+• Testing & QA
+• Client revisions
+• Basic troubleshooting
+Where: n8n community, Upwork, Guru
+Test: Give them a sample workflow to build
+
+OPTION 3: Project Manager ($30-60/hr)
+Tasks:
+• Client communication
+• Scope documentation
+• Timeline management
+• Quality assurance
+Where: LinkedIn, Upwork
+
+HIRING PROCESS:
+1. Post job with test project (paid $50-100)
+2. Review 3-5 candidates' test submissions
+3. 15-min video interview
+4. Trial project (1-2 workflows)
+5. Decision within 2 weeks
+
+COMPENSATION MODELS:
+• Hourly: Pay per task (easy to start)
+• Project split: 60/40 or 50/50 revenue share
+• Salary: $3K-6K/month (when steady work)
+• Retainer: $2K/month for 40 hours</div>
+            </div>
+
+            <div class="phase">
+                <strong>Productized Service Offerings</strong>
+                <div class="code">CONCEPT: Fixed scope, fixed price, predictable delivery
+
+EXAMPLE 1: "E-commerce Starter Pack"
+────────────────────────────────────────
+PRICE: $4,997 (one-time)
+DELIVERABLES:
+• Inventory sync workflow (3 platforms)
+• Order processing automation
+• Abandoned cart recovery
+• Daily sales report to Slack
+• 2 weeks delivery
+• 30 days support
+
+TARGET: New Shopify stores scaling up
+
+EXAMPLE 2: "Agency Reporting Suite"
+────────────────────────────────────────
+PRICE: $8,997 (one-time) OR $997/month
+DELIVERABLES:
+• Client report automation (5 clients)
+• Automated data pulls (GA4, Ads, Social)
+• Custom dashboard setup
+• Monthly optimization review
+• Unlimited clients after setup
+
+TARGET: Digital marketing agencies
+
+EXAMPLE 3: "AI Email Assistant"
+────────────────────────────────────────
+PRICE: $2,997 (setup) + $297/month
+DELIVERABLES:
+• Gmail/Outlook integration
+• AI-powered categorization
+• Draft responses for common questions
+• Priority inbox automation
+• Weekly performance reports
+
+TARGET: Customer support teams, executives
+
+BENEFITS OF PRODUCTIZATION:
+✓ Faster sales (no custom quotes)
+✓ Reusable templates (higher margins)
+✓ Predictable delivery (less stress)
+✓ Easy to market (clear value prop)
+✓ Scale without more hours</div>
+            </div>
+
+            <div class="phase">
+                <strong>Building a Workflow Marketplace</strong>
+                <div class="code">PASSIVE INCOME STRATEGY
+
+PLATFORM OPTIONS:
+• Gumroad - Easy, 10% fee
+• Lemonsqueezy - Low fees, good UX
+• Your own site - Stripe + download link
+
+WHAT TO SELL:
+1. Industry-specific workflow templates ($49-199)
+   → "Real Estate Lead Router" - $99
+   → "E-commerce Inventory Manager" - $149
+   → "Agency Client Reporter" - $199
+
+2. Workflow bundles ($297-497)
+   → "Complete E-commerce Suite" - 10 workflows
+   → "SaaS Onboarding Pack" - 8 workflows
+
+3. Video courses ($197-997)
+   → "n8n Mastery for Agencies" - $497
+   → "AI Integration with n8n" - $697
+
+4. Templates + Support ($997-2,997/year)
+   → Access to all templates
+   → Monthly new workflows
+   → Private Slack community
+   → Monthly Q&A calls
+
+MARKETING:
+• Blog posts linking to templates
+• YouTube tutorials with templates as bonus
+• Free template lead magnet → email sequence
+• Affiliate program (20% commission)
+
+REALISTIC INCOME:
+Month 1-3: $0-500 (building catalog)
+Month 4-6: $500-2,000 (marketing ramp)
+Month 7-12: $2,000-5,000 (compounding)
+Year 2+: $5,000-15,000/month passive
+
+EFFORT: 10-20 hrs/month after initial build</div>
+            </div>
+
+            <div class="success">
+                <strong>Retainer Model (Most Stable Income)</strong><br>
+                Instead of project-to-project, lock in monthly recurring revenue:<br><br>
+                <strong>Tier 1:</strong> $1,500/month - 10 hrs support, minor updates<br>
+                <strong>Tier 2:</strong> $3,500/month - 20 hrs, new workflows, priority support<br>
+                <strong>Tier 3:</strong> $7,500/month - 40 hrs, dedicated automation partner<br><br>
+                Goal: 5-10 retainer clients = $20K-50K/month stable base
+            </div>
+
+            <div class="highlight">
+                <strong>The $100K-$500K Path (Concrete Example)</strong><br>
+                Year 1: Solo, 15 projects @ $3K avg = $45K + learning<br>
+                Year 2: Solo optimized, 25 projects @ $5K avg = $125K<br>
+                Year 3: + 1 developer, 40 projects @ $6K avg = $240K (60% margin = $144K take-home)<br>
+                Year 4: + Team of 3, 80 projects @ $7K avg = $560K (50% margin = $280K take-home)<br><br>
+                OR: Year 3-4, pivot to 10 retainer clients @ $5K/month = $600K/year with more predictability
+            </div>
+        </section>
+
+        <section id="automations">
+            <h2>Common Automations Library</h2>
+            
+            <h3>E-commerce Workflows</h3>
+            
+            <div class="phase">
+                <strong>1. Multi-Channel Inventory Sync</strong>
+                <div class="code">PROBLEM: Selling on Shopify, Amazon, eBay - inventory gets out of sync
+VALUE: Prevent overselling, save 2-3 hrs/day manual updates
+────────────────────────────────────────────────
+
+WORKFLOW:
+[Schedule: Every 15 minutes]
+    ↓
+[Shopify: Get all products with variants]
+    ↓
+[Loop through each product]
+    ↓
+    [Get current Shopify inventory]
+        ↓
+        [Amazon: Update inventory via SP-API]
+        ↓
+        [eBay: Update inventory via Trading API]
+        ↓
+        [Google Sheet: Log sync timestamp]
+    ↓
+[IF: Low stock detected (< 10 units)]
+    ↓
+    [Slack: Alert purchasing team]
+
+KEY CODE SNIPPETS:
+────────────────────────────────────────────────
+SHOPIFY GET INVENTORY:
+GET https://{{shop}}.myshopify.com/admin/api/2024-01/products.json
+Response: Extract inventory_quantity per variant
+
+AMAZON UPDATE:
+POST https://sellingpartnerapi-na.amazon.com/listings/2021-08-01/items/{{sku}}/inventory
+Headers:
+  x-amz-access-token: {{amazonToken}}
+Body:
+{
+  "productType": "PRODUCT",
+  "patches": [{
+    "op": "replace",
+    "path": "/attributes/fulfillment_availability",
+    "value": [{
+      "quantity": {{ $json.shopifyInventory }}
+    }]
+  }]
+}
+
+EBAY UPDATE:
+POST https://api.ebay.com/sell/inventory/v1/inventory_item/{{sku}}
+Headers:
+  Authorization: Bearer {{ebayToken}}
+Body:
+{
+  "availability": {
+    "shipToLocationAvailability": {
+      "quantity": {{ $json.shopifyInventory }}
+    }
+  }
+}
+
+LOW STOCK ALERT:
+Slack message:
+⚠️ *Low Stock Alert*
+Product: {{ $json.productName }}
+SKU: {{ $json.sku }}
+Current: {{ $json.quantity }} units
+Reorder threshold: 10 units
+
+PRICING: $2,500-4,000 setup + $500-1,000/mo maintenance</div>
+            </div>
+
+            <div class="phase">
+                <strong>2. Abandoned Cart Recovery</strong>
+                <div class="code">PROBLEM: 70% of carts abandoned, losing $10K+/month
+VALUE: Recover 10-15% of abandoned carts
+────────────────────────────────────────────────
+
+WORKFLOW:
+[Shopify Webhook: Checkout Created]
+    ↓
+[Wait: 1 hour]
+    ↓
+[Shopify: Check if order completed]
+    ↓
+[IF: Still abandoned]
+    ↓
+    [SendGrid: Send recovery email #1]
+        ↓
+        [Wait: 24 hours]
+        ↓
+        [Check again: Still abandoned?]
+            ↓
+            [SendGrid: Email #2 with 10% discount code]
+            ↓
+            [Wait: 48 hours]
+            ↓
+            [SendGrid: Final email with 15% discount]
+
+SHOPIFY WEBHOOK SETUP:
+────────────────────────────────────────────────
+Event: checkouts/create
+Payload includes:
+- Customer email
+- Cart items
+- Total amount
+- Checkout URL
+
+EMAIL SEQUENCE:
+────────────────────────────────────────────────
+EMAIL 1 (After 1 hour):
+Subject: You left something behind! 👀
+
+Hi {{ $json.customer.first_name }},
+
+Looks like you got distracted while shopping. 
+We saved your cart:
+
+{{ $json.line_items.map(item => 
+   `• ${item.title} - $${item.price}`
+).join('\n') }}
+
+Total: ${{ $json.total_price }}
+
+[Complete Your Purchase] ← Checkout URL
+
+EMAIL 2 (After 24 hours):
+Subject: Still thinking? Here's 10% off! 🎁
+
+We get it - sometimes you need time to decide.
+
+As a thank you for considering us, here's 10% off:
+Code: WELCOME10
+
+Your cart expires in 48 hours!
+
+[Claim Discount & Checkout]
+
+EMAIL 3 (After 72 hours):
+Subject: Last chance - 15% off expires tonight! ⏰
+
+This is it! Your cart expires at midnight.
+
+We rarely do this, but here's 15% off:
+Code: FINALCHANCE15
+
+[Complete Order Now]
+
+TRACK CONVERSIONS:
+────────────────────────────────────────────────
+Google Sheet columns:
+- Email sent date
+- Customer email
+- Cart value
+- Email # (1, 2, or 3)
+- Converted? (check daily)
+- Revenue recovered
+
+CODE: Check if converted
+GET https://{{shop}}.myshopify.com/admin/api/2024-01/orders.json?email={{ $json.email }}
+IF: Order found with cart token → Mark as converted
+
+PRICING: $1,500-2,500 + email platform costs</div>
+            </div>
+
+            <div class="phase">
+                <strong>3. Order Processing & Fulfillment</strong>
+                <div class="code">PROBLEM: Manual order entry into fulfillment system, 30+ min per order
+VALUE: Process 100+ orders/day automatically
+────────────────────────────────────────────────
+
+WORKFLOW:
+[Shopify Webhook: Order Paid]
+    ↓
+[IF: Payment status = paid]
+    ↓
+    [Switch: Product type]
+        ├─ Physical → Fulfillment workflow
+        └─ Digital → Instant delivery
+    ↓
+[ShipStation: Create shipping order]
+    ↓
+[Wait: For shipment webhook]
+    ↓
+[Shopify: Add tracking to order]
+    ↓
+[SendGrid: Send shipping notification]
+    ↓
+[Google Sheets: Log for analytics]
+
+SHIPSTATION API:
+────────────────────────────────────────────────
+CREATE ORDER:
+POST https://ssapi.shipstation.com/orders/createorder
+Auth: Basic {{base64(apiKey:apiSecret)}}
+Body:
+{
+  "orderNumber": "{{ $json.order_number }}",
+  "orderDate": "{{ $json.created_at }}",
+  "orderStatus": "awaiting_shipment",
+  "customerEmail": "{{ $json.customer.email }}",
+  "billTo": {
+    "name": "{{ $json.billing_address.name }}",
+    "street1": "{{ $json.billing_address.address1 }}",
+    "city": "{{ $json.billing_address.city }}",
+    "state": "{{ $json.billing_address.province_code }}",
+    "postalCode": "{{ $json.billing_address.zip }}",
+    "country": "{{ $json.billing_address.country_code }}"
+  },
+  "shipTo": {
+    "name": "{{ $json.shipping_address.name }}",
+    "street1": "{{ $json.shipping_address.address1 }}",
+    "city": "{{ $json.shipping_address.city }}",
+    "state": "{{ $json.shipping_address.province_code }}",
+    "postalCode": "{{ $json.shipping_address.zip }}",
+    "country": "{{ $json.shipping_address.country_code }}"
+  },
+  "items": {{ $json.line_items.map(item => ({
+    lineItemKey: item.id,
+    sku: item.sku,
+    name: item.name,
+    quantity: item.quantity,
+    unitPrice: item.price
+  })) }}
+}
+
+TRACKING UPDATE TO SHOPIFY:
+────────────────────────────────────────────────
+POST https://{{shop}}.myshopify.com/admin/api/2024-01/orders/{{ $json.orderId }}/fulfillments.json
+Body:
+{
+  "fulfillment": {
+    "location_id": {{ $json.locationId }},
+    "tracking_number": "{{ $json.trackingNumber }}",
+    "tracking_url": "{{ $json.trackingUrl }}",
+    "tracking_company": "{{ $json.carrier }}",
+    "notify_customer": false
+  }
+}
+
+SHIPPING NOTIFICATION EMAIL:
+────────────────────────────────────────────────
+Subject: Your order is on the way! 📦
+
+Hi {{ $json.customerName }},
+
+Great news! Order #{{ $json.orderNumber }} has shipped.
+
+Tracking: {{ $json.trackingNumber }}
+Carrier: {{ $json.carrier }}
+Estimated delivery: {{ $json.estimatedDelivery }}
+
+[Track Your Package]
+
+Items shipped:
+{{ $json.items.map(i => `• ${i.name} (Qty: ${i.quantity})`).join('\n') }}
+
+Questions? Reply to this email.
+
+PRICING: $2,000-3,500</div>
+            </div>
+
+            <div class="phase">
+                <strong>4. Product Review Request Automation</strong>
+                <div class="code">PROBLEM: Low review rate, manually emailing customers
+VALUE: Increase reviews by 300%, build social proof
+────────────────────────────────────────────────
+
+WORKFLOW:
+[Shopify Webhook: Order Fulfilled]
+    ↓
+[Wait: 7 days (product arrival)]
+    ↓
+[Shopify: Check if already reviewed]
+    ↓
+[IF: No review yet]
+    ↓
+    [SendGrid: Send review request]
+    ↓
+    [Wait: 7 days]
+    ↓
+    [Check again: Still no review?]
+        ↓
+        [SendGrid: Reminder with incentive]
+
+REVIEW REQUEST EMAIL:
+────────────────────────────────────────────────
+Subject: How's your {{ $json.productName }}? ⭐
+
+Hi {{ $json.firstName }},
+
+Hope you're loving your recent purchase!
+
+Product: {{ $json.productName }}
+Order #{{ $json.orderNumber }}
+
+Would you mind sharing your experience? 
+Reviews help other customers make confident decisions.
+
+[Leave a Review] ← Direct review link
+
+It takes just 30 seconds!
+
+Thanks,
+{{ $json.storeName }}
+
+REMINDER EMAIL (with incentive):
+────────────────────────────────────────────────
+Subject: 🎁 Get 15% off for your review
+
+Quick reminder to review your {{ $json.productName }}!
+
+As thanks, here's 15% off your next order:
+Code: REVIEW15
+
+[Write Review & Claim Discount]
+
+Expires in 7 days!
+
+GENERATE REVIEW LINK:
+────────────────────────────────────────────────
+Shopify format:
+https://{{shop}}.myshopify.com/products/{{handle}}#review-form
+
+Or use review app API (Judge.me, Yotpo, Loox):
+POST https://api.judge.me/api/v1/review_requests
+Body:
+{
+  "shop_domain": "{{ $json.shop }}",
+  "email": "{{ $json.customerEmail }}",
+  "order_id": "{{ $json.orderId }}",
+  "platform": "shopify"
+}
+
+TRACK RESULTS:
+────────────────────────────────────────────────
+Google Sheet:
+- Customer email
+- Product
+- Email sent date
+- Review submitted? (check weekly)
+- Review rating
+- Coupon used?
+
+Calculate:
+- Review request → review conversion rate
+- Average rating
+- Coupon redemption rate
+
+PRICING: $800-1,500</div>
+            </div>
+
+            <div class="phase">
+                <strong>5. Customer Segmentation & Tagging</strong>
+                <div class="code">PROBLEM: All customers treated same, no personalization
+VALUE: Target marketing, increase repeat purchases by 40%
+────────────────────────────────────────────────
+
+WORKFLOW:
+[Shopify Webhook: Order Paid]
+    ↓
+[Code: Calculate customer metrics]
+    ↓
+[Shopify: Get customer order history]
+    ↓
+[Code: Determine segment tags]
+    ↓
+[Shopify: Update customer tags]
+    ↓
+[Klaviyo/Mailchimp: Sync segments]
+
+SEGMENTATION LOGIC:
+────────────────────────────────────────────────
+const customer = $json.customer;
+const orders = $json.orders;
+
+// Calculate metrics
+const totalOrders = orders.length;
+const totalSpent = orders.reduce((sum, o) => sum + parseFloat(o.total_price), 0);
+const avgOrderValue = totalSpent / totalOrders;
+const daysSinceLastOrder = (Date.now() - new Date(orders[0].created_at)) / (1000 * 60 * 60 * 24);
+
+// Determine segments
+let tags = [];
+
+// VIP customers
+if (totalSpent > 1000 || totalOrders >= 5) {
+  tags.push('VIP');
+}
+
+// High AOV
+if (avgOrderValue > 200) {
+  tags.push('High-AOV');
+}
+
+// At-risk (haven't ordered in 90 days)
+if (daysSinceLastOrder > 90 && totalOrders > 0) {
+  tags.push('At-Risk');
+}
+
+// New customer
+if (totalOrders === 1) {
+  tags.push('New-Customer');
+}
+
+// Frequent buyer
+if (totalOrders >= 3 && daysSinceLastOrder < 60) {
+  tags.push('Frequent-Buyer');
+}
+
+// Product preferences
+const categories = {};
+orders.forEach(order => {
+  order.line_items.forEach(item => {
+    const type = item.product_type;
+    categories[type] = (categories[type] || 0) + 1;
+  });
+});
+
+const topCategory = Object.entries(categories)
+  .sort((a, b) => b[1] - a[1])[0]?.[0];
+
+if (topCategory) {
+  tags.push(`Prefers-${topCategory}`);
+}
+
+return [{json: {customerId: customer.id, tags}}];
+
+UPDATE SHOPIFY TAGS:
+────────────────────────────────────────────────
+PUT https://{{shop}}.myshopify.com/admin/api/2024-01/customers/{{ $json.customerId }}.json
+Body:
+{
+  "customer": {
+    "id": {{ $json.customerId }},
+    "tags": "{{ $json.tags.join(', ') }}"
+  }
+}
+
+SYNC TO EMAIL PLATFORM:
+────────────────────────────────────────────────
+POST https://a.klaviyo.com/api/v2/list/{{listId}}/subscribe
+Body:
+{
+  "profiles": [{
+    "email": "{{ $json.email }}",
+    "properties": {
+      "customer_segment": "{{ $json.tags[0] }}",
+      "total_spent": {{ $json.totalSpent }},
+      "order_count": {{ $json.totalOrders }},
+      "vip": {{ $json.tags.includes('VIP') }}
+    }
+  }]
+}
+
+AUTOMATED CAMPAIGNS BY SEGMENT:
+────────────────────────────────────────────────
+VIP: Exclusive previews, early access, concierge service
+New Customer: Welcome series, product education
+At-Risk: Win-back campaigns, special offers
+High-AOV: Premium product recommendations
+Frequent-Buyer: Loyalty rewards, referral program
+
+PRICING: $1,500-2,500</div>
+            </div>
+
+            <h3>Marketing Automation Templates</h3>
+
+            <div class="phase">
+                <strong>1. Lead Capture & Nurture Sequence</strong>
+                <div class="code">PROBLEM: Leads go cold, no follow-up system
+VALUE: Convert 20-30% more leads to customers
+────────────────────────────────────────────────
+
+WORKFLOW:
+[Webhook: Form submission]
+    ↓
+[Validate & clean data]
+    ↓
+[Add to CRM (HubSpot/Salesforce)]
+    ↓
+[Add to email sequence]
+    ↓
+[Day 0: Welcome email]
+    ↓
+[Wait: 2 days]
+    ↓
+[Day 2: Value email #1]
+    ↓
+[Wait: 3 days]
+    ↓
+[Day 5: Case study]
+    ↓
+[Wait: 4 days]
+    ↓
+[Day 9: Direct offer]
+    ↓
+[Track: Opens, clicks, replies]
+
+EMAIL SEQUENCE:
+────────────────────────────────────────────────
+DAY 0 - WELCOME:
+Subject: Thanks for downloading [Resource]! 📚
+
+Hi {{ $json.firstName }},
+
+Your [guide/template/ebook] is ready:
+[Download Link]
+
+While you're reading, here's what happens next:
+• Day 2: I'll share [specific value]
+• Day 5: A case study from [industry]
+• Day 9: An exclusive offer
+
+Quick question: What's your #1 challenge with [topic]?
+Just hit reply - I read every response!
+
+DAY 2 - VALUE:
+Subject: The #1 mistake people make with [topic]
+
+{{ $json.firstName }},
+
+After helping 100+ companies with [solution], 
+I've noticed one pattern:
+
+[Specific mistake they're making]
+
+Here's how to fix it: [Quick tip]
+
+Want to dive deeper? [Link to blog post]
+
+DAY 5 - SOCIAL PROOF:
+Subject: How [Company] achieved [result] in [timeframe]
+
+Real story:
+
+[Company] was struggling with [problem].
+We implemented [solution].
+Result: [Specific outcome with numbers]
+
+Read the full case study: [Link]
+
+Think this could work for you?
+
+DAY 9 - OFFER:
+Subject: Ready to get started?
+
+You've been learning about [topic] all week.
+
+If you're ready to implement this in your business,
+I have 3 spots open this month for [service].
+
+Here's what's included:
+• [Benefit 1]
+• [Benefit 2]
+• [Benefit 3]
+
+Investment: $[Price]
+Timeline: [Duration]
+
+[Book a Free Strategy Call]
+
+No pressure - only reach out if it's a fit!
+
+TRACKING & OPTIMIZATION:
+────────────────────────────────────────────────
+Google Sheet columns:
+- Lead email
+- Source
+- Sequence started date
+- Email 1 opened? Clicked?
+- Email 2 opened? Clicked?
+- Email 3 opened? Clicked?
+- Email 4 opened? Clicked?
+- Booked call? (Y/N)
+- Converted to customer? (Y/N)
+- Revenue generated
+
+Optimization:
+- If open rate < 20%: Test subject lines
+- If click rate < 5%: Test CTAs
+- If call booking < 10%: Test offer/timing
+- If conversion < 15%: Improve offer/sales process
+
+SENDGRID TRACKING:
+────────────────────────────────────────────────
+Enable event webhooks:
+Events: opened, clicked, bounced, unsubscribed
+Webhook URL: Your n8n endpoint
+
+Process events:
+[Webhook: SendGrid event]
+    ↓
+[Update Google Sheet with event]
+    ↓
+[IF: High engagement (3+ opens)]
+        ↓
+        [Slack: Alert sales team - hot lead!]
+
+PRICING: $1,200-2,000</div>
+            </div>
+
+            <div class="phase">
+                <strong>2. Social Media Cross-Posting</strong>
+                <div class="code">PROBLEM: Manually posting same content to 5+ platforms
+VALUE: Save 5-10 hours/week, consistent presence
+────────────────────────────────────────────────
+
+WORKFLOW:
+[Airtable: New record in Content Calendar]
+    ↓
+[Wait until: Scheduled publish time]
+    ↓
+[Get content & media from Airtable]
+    ↓
+[Split into branches for each platform]
+        ↓
+    ├─ [LinkedIn: Create post]
+    ├─ [Twitter: Create tweet]
+    ├─ [Facebook: Create post]
+    ├─ [Instagram: Create post via API]
+    └─ [Pinterest: Create pin]
+    ↓
+[Update Airtable: Mark as published]
+    ↓
+[Slack: Notify team]
+
+AIRTABLE CONTENT CALENDAR:
+────────────────────────────────────────────────
+Fields:
+- Content: Text content
+- Image: Attachment (optional)
+- Platforms: Multi-select (LinkedIn, Twitter, etc.)
+- Publish date/time: Date field
+- Status: Single select (Draft, Scheduled, Published)
+- Post URLs: Long text (filled after posting)
+
+PLATFORM-SPECIFIC FORMATTING:
+────────────────────────────────────────────────
+Code node to adapt content:
+
+const content = $json.content;
+const platforms = $json.platforms;
+
+// LinkedIn: Professional tone, can be longer
+const linkedInText = content;
+
+// Twitter: 280 char limit, add hashtags
+const twitterText = content.length > 260 
+  ? content.substring(0, 257) + '...'
+  : content;
+
+// Instagram: Emoji-heavy, hashtags
+const instagramText = content + '\n\n' + 
+  ['#marketing', '#business', '#growth'].join(' ');
+
+// Facebook: Casual, can be longer
+const facebookText = content;
+
+return [{
+  json: {
+    linkedin: linkedInText,
+    twitter: twitterText,
+    instagram: instagramText,
+    facebook: facebookText,
+    image: $json.image
+  }
+}];
+
+LINKEDIN API:
+────────────────────────────────────────────────
+POST https://api.linkedin.com/v2/ugcPosts
+Headers:
+  Authorization: Bearer {{linkedInToken}}
+Body:
+{
+  "author": "urn:li:person:{{personId}}",
+  "lifecycleState": "PUBLISHED",
+  "specificContent": {
+    "com.linkedin.ugc.ShareContent": {
+      "shareCommentary": {
+        "text": "{{ $json.linkedin }}"
+      },
+      "shareMediaCategory": "IMAGE",
+      "media": [{
+        "status": "READY",
+        "media": "{{uploadedImageUrn}}"
+      }]
+    }
+  },
+  "visibility": {
+    "com.linkedin.ugc.MemberNetworkVisibility": "PUBLIC"
+  }
+}
+
+TWITTER API (X):
+────────────────────────────────────────────────
+POST https://api.twitter.com/2/tweets
+Headers:
+  Authorization: Bearer {{twitterToken}}
+Body:
+{
+  "text": "{{ $json.twitter }}"
+}
+
+With media:
+First upload: POST /1.1/media/upload.json
+Then tweet with: "media_ids": ["{{mediaId}}"]
+
+FACEBOOK API:
+────────────────────────────────────────────────
+POST https://graph.facebook.com/v18.0/{{pageId}}/feed
+Query params:
+  message={{ $json.facebook }}
+  access_token={{pageAccessToken}}
+
+With photo:
+POST /{{pageId}}/photos
+  url={{imageUrl}}
+  caption={{ $json.facebook }}
+
+ANALYTICS TRACKING:
+────────────────────────────────────────────────
+After posting, store post IDs in Airtable.
+
+Daily scheduled workflow:
+[Schedule: Every day 9 AM]
+    ↓
+[Get yesterday's posts from Airtable]
+    ↓
+[For each platform, get analytics]
+        ↓
+    ├─ LinkedIn: Get post stats
+    ├─ Twitter: Get tweet stats
+    ├─ Facebook: Get post insights
+    └─ Instagram: Get post insights
+    ↓
+[Update Airtable with metrics]
+    ↓
+[Google Sheets: Daily summary]
+
+PRICING: $1,500-2,500</div>
+            </div>
+
+            <div class="phase">
+                <strong>3. Webinar Registration & Follow-up</strong>
+                <div class="code">PROBLEM: Manual webinar management, poor attendance
+VALUE: Increase show-up rate from 30% to 60%
+────────────────────────────────────────────────
+
+WORKFLOW:
+[Webhook: Webinar registration form]
+    ↓
+[Add to Zoom webinar]
+    ↓
+[Add to email sequence]
+    ↓
+[Send confirmation email with calendar invite]
+    ↓
+[Wait: Until 24 hours before]
+    ↓
+[Send reminder #1]
+    ↓
+[Wait: Until 1 hour before]
+    ↓
+[Send reminder #2]
+    ↓
+[Wait: Until webinar ends]
+    ↓
+[IF: Attended]
+        ↓
+        [Send thank you + replay + offer]
+    [ELSE: No-show]
+        ↓
+        [Send replay + reschedule link]
+
+ZOOM WEBINAR API:
+────────────────────────────────────────────────
+ADD REGISTRANT:
+POST https://api.zoom.us/v2/webinars/{{webinarId}}/registrants
+Headers:
+  Authorization: Bearer {{zoomToken}}
+Body:
+{
+  "email": "{{ $json.email }}",
+  "first_name": "{{ $json.firstName }}",
+  "last_name": "{{ $json.lastName }}",
+  "org": "{{ $json.company }}"
+}
+
+Response includes:
+- join_url (unique for each registrant)
+- registrant_id
+
+CALENDAR INVITE (ICS FORMAT):
+────────────────────────────────────────────────
+Code node to generate:
+
+const event = {
+  start: new Date($json.webinarDate),
+  end: new Date(new Date($json.webinarDate).getTime() + 60*60*1000), // +1 hour
+  title: $json.webinarTitle,
+  description: `Join here: ${$json.joinUrl}`,
+  location: 'Online (Zoom)'
+};
+
+const ics = `BEGIN:VCALENDAR
+VERSION:2.0
+BEGIN:VEVENT
+DTSTART:${event.start.toISOString().replace(/[-:]/g, '').split('.')[0]}Z
+DTEND:${event.end.toISOString().replace(/[-:]/g, '').split('.')[0]}Z
+SUMMARY:${event.title}
+DESCRIPTION:${event.description}
+LOCATION:${event.location}
+END:VEVENT
+END:VCALENDAR`;
+
+return [{json: {icsFile: Buffer.from(ics).toString('base64')}}];
+
+EMAIL SEQUENCE:
+────────────────────────────────────────────────
+CONFIRMATION:
+Subject: You're registered! [Webinar Title] 🎉
+
+Hi {{ $json.firstName }},
+
+You're all set for:
+📅 {{ $json.webinarDate }}
+⏰ {{ $json.webinarTime }}
+📍 Online (Zoom)
+
+[Add to Calendar] ← .ics attachment
+
+What to expect:
+• [Agenda item 1]
+• [Agenda item 2]
+• [Agenda item 3]
+
+Your unique join link:
+{{ $json.joinUrl }}
+
+See you there!
+
+REMINDER 24 HOURS:
+Subject: Tomorrow! [Webinar Title]
+
+Quick reminder - your webinar is tomorrow!
+
+📅 {{ $json.webinarDate }}
+⏰ {{ $json.webinarTime }}
+
+Prepare by:
+• [Pre-webinar task if applicable]
+• Submit questions: [Link]
+
+Join link: {{ $json.joinUrl }}
+
+REMINDER 1 HOUR:
+Subject: Starting in 1 hour! 🚀
+
+{{ $json.firstName }}, we're going live in 60 minutes!
+
+Join here: {{ $json.joinUrl }}
+
+Grab your coffee ☕ and we'll see you soon!
+
+POST-WEBINAR (Attendees):
+Subject: Thanks for attending + Exclusive offer 🎁
+
+Great seeing you on the webinar!
+
+As promised, here's the replay:
+{{ $json.replayUrl }}
+
+Plus, an exclusive offer for attendees:
+{{ $json.offerDetails }}
+
+[Claim Offer] ← CTA
+
+Questions? Reply to this email!
+
+POST-WEBINAR (No-shows):
+Subject: Sorry we missed you! Here's the replay
+
+We missed you on today's webinar!
+
+Don't worry - here's the full replay:
+{{ $json.replayUrl }}
+
+Can't make live events? We have an on-demand option:
+[Learn More]
+
+GET ATTENDANCE DATA:
+────────────────────────────────────────────────
+After webinar:
+GET https://api.zoom.us/v2/report/webinars/{{webinarId}}/participants
+
+Response includes:
+- Participant email
+- Join time
+- Leave time  
+- Duration
+
+Match with registrants to determine who attended.
+
+PRICING: $1,200-2,000</div>
+            </div>
+
+            <h3>Internal Operations</h3>
+
+            <div class="phase">
+                <strong>1. Employee Onboarding Automation</strong>
+                <div class="code">PROBLEM: Manual account creation, missed steps
+VALUE: Onboard new hires in 1 hour instead of 3 days
+────────────────────────────────────────────────
+
+WORKFLOW:
+[Webhook: New hire form submitted]
+    ↓
+[Create accounts in all systems]
+        ↓
+    ├─ Google Workspace: Create user
+    ├─ Slack: Invite to workspace
+    ├─ GitHub: Add to organization
+    ├─ Notion: Create personal workspace
+    └─ 1Password: Create employee vault
+    ↓
+[Assign to teams/channels]
+    ↓
+[Send welcome email package]
+    ↓
+[Create onboarding tasks in project management]
+    ↓
+[Notify manager and IT]
+
+GOOGLE WORKSPACE:
+────────────────────────────────────────────────
+POST https://admin.googleapis.com/admin/directory/v1/users
+OAuth: Google Admin SDK
+Body:
+{
+  "primaryEmail": "{{ $json.firstName.toLowerCase() }}.{{ $json.lastName.toLowerCase() }}@company.com",
+  "name": {
+    "givenName": "{{ $json.firstName }}",
+    "familyName": "{{ $json.lastName }}"
+  },
+  "password": "{{ randomSecurePassword() }}",
+  "changePasswordAtNextLogin": true,
+  "orgUnitPath": "/{{ $json.department }}"
+}
+
+SLACK INVITATION:
+────────────────────────────────────────────────
+POST https://slack.com/api/admin.users.invite
+Headers:
+  Authorization: Bearer {{slackAdminToken}}
+Body:
+{
+  "email": "{{ $json.workEmail }}",
+  "team_id": "{{teamId}}",
+  "channel_ids": "{{defaultChannels}},{{ $json.departmentChannel }}",
+  "real_name": "{{ $json.firstName }} {{ $json.lastName }}"
+}
+
+GITHUB:
+────────────────────────────────────────────────
+PUT https://api.github.com/orgs/{{orgName}}/memberships/{{ $json.githubUsername }}
+Headers:
+  Authorization: token {{githubToken}}
+Body:
+{
+  "role": "member"
+}
+
+Add to teams:
+PUT /orgs/{{org}}/teams/{{ $json.teamId }}/memberships/{{ $json.githubUsername }}
+
+NOTION:
+────────────────────────────────────────────────
+Create employee page:
+POST https://api.notion.com/v1/pages
+Body:
+{
+  "parent": {"database_id": "{{employeeDbId}}"},
+  "properties": {
+    "Name": {"title": [{"text": {"content": "{{ $json.firstName }} {{ $json.lastName }}"}}]},
+    "Email": {"email": "{{ $json.workEmail }}"},
+    "Department": {"select": {"name": "{{ $json.department }}"}},
+    "Start Date": {"date": {"start": "{{ $json.startDate }}"}}
+  }
+}
+
+ONBOARDING TASK CHECKLIST:
+────────────────────────────────────────────────
+Create in Asana/Monday/ClickUp:
+
+POST https://app.asana.com/api/1.0/tasks
+Body:
+{
+  "name": "Onboarding: {{ $json.firstName }} {{ $json.lastName }}",
+  "projects": ["{{onboardingProjectId}}"],
+  "assignee": "{{managerId}}",
+  "due_on": "{{ DateTime.fromISO($json.startDate).plus({days: 7}).toFormat('yyyy-MM-dd') }}",
+  "notes": "Checklist:\n☐ IT setup complete\n☐ First day orientation\n☐ Team introductions\n☐ System access verified\n☐ Week 1 check-in"
+}
+
+WELCOME EMAIL PACKAGE:
+────────────────────────────────────────────────
+Subject: Welcome to [Company]! 🎉
+
+Hi {{ $json.firstName }},
+
+We're thrilled to have you join the team!
+
+YOUR ACCOUNTS:
+• Email: {{ $json.workEmail }}
+  Password: Sent separately (check spam!)
+  
+• Slack: Invitation sent to {{ $json.personalEmail }}
+  Join: {{slackWorkspaceUrl}}
+  
+• Other tools: You'll receive invites shortly
+
+FIRST DAY ({{ $json.startDate }}):
+• 9:00 AM: Meet your manager ({{ $json.managerName }})
+• 10:00 AM: IT setup & orientation
+• 12:00 PM: Team lunch
+• 2:00 PM: Department overview
+
+RESOURCES:
+• Employee handbook: [Link]
+• Benefits info: [Link]  
+• Who's who: [Link to org chart]
+
+Questions before you start? Reply to this email!
+
+See you on {{ DateTime.fromISO($json.startDate).toFormat('MMMM dd') }}!
+
+MANAGER NOTIFICATION:
+────────────────────────────────────────────────
+Slack DM:
+
+🎊 *New Team Member Onboarding Started*
+
+Name: {{ $json.firstName }} {{ $json.lastName }}
+Department: {{ $json.department }}
+Start Date: {{ $json.startDate }}
+Role: {{ $json.title }}
+
+All accounts created:
+✅ Google Workspace
+✅ Slack  
+✅ GitHub
+✅ Notion
+✅ Project management
+
+Onboarding tasks assigned to you in Asana.
+
+[View Onboarding Checklist]
+
+PRICING: $2,500-4,000</div>
+            </div>
+
+            <div class="phase">
+                <strong>2. Expense Approval Workflow</strong>
+                <div class="code">PROBLEM: Manual expense review, slow reimbursement
+VALUE: Process expenses in minutes, not days
+────────────────────────────────────────────────
+
+WORKFLOW:
+[Webhook: Expense submitted (Form/App)]
+    ↓
+[Validate receipt & amount]
+    ↓
+[IF: Amount < $500]
+        ↓
+        [Auto-approve]
+    [ELSE: Amount >= $500]
+        ↓
+        [Slack: Send to manager for approval]
+        ↓
+        [Wait: For approval response]
+        ↓
+        [IF: Approved]
+            ↓
+            [Add to accounting system]
+            ↓
+            [Schedule payment]
+        [ELSE: Rejected]
+            ↓
+            [Notify employee with reason]
+
+EXPENSE SUBMISSION FORM:
+────────────────────────────────────────────────
+Fields:
+- Employee name/email
+- Expense date
+- Category (Travel, Meals, Software, etc.)
+- Amount
+- Description
+- Receipt (file upload)
+- Business purpose
+
+VALIDATION:
+────────────────────────────────────────────────
+Code node:
+
+const expense = $json;
+
+// Check required fields
+if (!expense.receipt) {
+  throw new Error('Receipt required');
+}
+
+// Check amount format
+const amount = parseFloat(expense.amount);
+if (isNaN(amount) || amount <= 0) {
+  throw new Error('Invalid amount');
+}
+
+// Check date (not future)
+const expenseDate = new Date(expense.date);
+if (expenseDate > new Date()) {
+  throw new Error('Expense date cannot be in future');
+}
+
+// Check age (not older than 90 days)
+const daysSince = (Date.now() - expenseDate) / (1000*60*60*24);
+if (daysSince > 90) {
+  throw new Error('Expenses must be submitted within 90 days');
+}
+
+// Category limits
+const limits = {
+  'Meals': 75,
+  'Software': 500,
+  'Travel': 2000
+};
+
+if (limits[expense.category] && amount > limits[expense.category]) {
+  expense.requiresApproval = true;
+  expense.approvalReason = `Exceeds ${expense.category} limit`;
+}
+
+return [{json: expense}];
+
+SLACK APPROVAL REQUEST:
+────────────────────────────────────────────────
+Channel: DM to manager
+
+*New Expense Approval Needed*
+
+Employee: {{ $json.employeeName }}
+Date: {{ $json.date }}
+Category: {{ $json.category }}
+Amount: ${{ $json.amount }}
+
+Purpose: {{ $json.description }}
+
+Receipt: [View Receipt]({{ $json.receiptUrl }})
+
+{
+  "blocks": [{
+    "type": "section",
+    "text": {"type": "mrkdwn", "text": "Approve this expense?"}
+  }, {
+    "type": "actions",
+    "elements": [
+      {
+        "type": "button",
+        "text": {"type": "plain_text", "text": "✅ Approve"},
+        "value": "approve_{{ $json.expenseId }}",
+        "style": "primary"
+      },
+      {
+        "type": "button",
+        "text": {"type": "plain_text", "text": "❌ Reject"},
+        "value": "reject_{{ $json.expenseId }}",
+        "style": "danger"
+      }
+    ]
+  }]
+}
+
+PROCESS APPROVAL:
+────────────────────────────────────────────────
+Wait node receives Slack webhook when button clicked.
+
+Parse response:
+const action = $json.actions[0].value; // "approve_123" or "reject_123"
+const [decision, expenseId] = action.split('_');
+
+if (decision === 'approve') {
+  // Proceed to accounting
+} else {
+  // Notify employee of rejection
+}
+
+ADD TO QUICKBOOKS:
+────────────────────────────────────────────────
+POST https://quickbooks.api.intuit.com/v3/company/{{companyId}}/bill
+OAuth: QuickBooks OAuth2
+Body:
+{
+  "VendorRef": {"value": "{{ $json.employeeVendorId }}"},
+  "Line": [{
+    "Amount": {{ $json.amount }},
+    "DetailType": "AccountBasedExpenseLineDetail",
+    "AccountBasedExpenseLineDetail": {
+      "AccountRef": {"value": "{{ $json.expenseAccountId }}"}
+    },
+    "Description": "{{ $json.description }}"
+  }],
+  "TotalAmt": {{ $json.amount }}
+}
+
+EMPLOYEE NOTIFICATION:
+────────────────────────────────────────────────
+APPROVED:
+Subject: ✅ Expense Approved - ${{ $json.amount }}
+
+Hi {{ $json.employeeName }},
+
+Your expense has been approved!
+
+Amount: ${{ $json.amount }}
+Date: {{ $json.date }}
+Category: {{ $json.category }}
+
+Payment will be processed in the next payroll cycle 
+({{ $json.nextPayrollDate }}).
+
+Questions? Contact accounting@company.com
+
+REJECTED:
+Subject: Expense Requires Update - ${{ $json.amount }}
+
+Hi {{ $json.employeeName }},
+
+Your expense submission needs attention.
+
+Amount: ${{ $json.amount }}
+Reason: {{ $json.rejectionReason }}
+
+Please resubmit with the requested changes.
+
+[Resubmit Expense]
+
+ANALYTICS DASHBOARD:
+────────────────────────────────────────────────
+Google Sheet tracking:
+- Submission date
+- Employee
+- Category
+- Amount
+- Approval status
+- Approver
+- Time to approval
+- Payment date
+
+Monthly summary:
+- Total expenses by category
+- Average approval time
+- Top spenders
+- Policy violations
+
+PRICING: $1,800-2,800</div>
+            </div>
+
+            <h3>AI-Powered Workflows</h3>
+
+            <div class="phase">
+                <strong>1. AI Email Categorization & Auto-Response</strong>
+                <div class="code">PROBLEM: Support inbox overwhelmed, slow responses
+VALUE: 70% of emails auto-handled, 10x faster response
+────────────────────────────────────────────────
+
+WORKFLOW:
+[Gmail Trigger: New email]
+    ↓
+[AI: Categorize & analyze email]
+    ↓
+[Switch: By category]
+        ├─ FAQ → [AI draft] → [Auto-send]
+        ├─ Support → [AI draft] → [Queue for review]
+        ├─ Sales → [Forward to sales team]
+        └─ Urgent → [Immediate escalation]
+
+AI CATEGORIZATION PROMPT:
+────────────────────────────────────────────────
+HTTP Request to OpenAI:
+
+POST https://api.openai.com/v1/chat/completions
+Body:
+{
+  "model": "gpt-4o",
+  "messages": [{
+    "role": "system",
+    "content": "You are an email categorization system. Analyze emails and return ONLY valid JSON with this exact structure: {\"category\": \"FAQ|Support|Sales|Billing|Urgent|Spam\", \"urgency\": \"Low|Medium|High|Critical\", \"sentiment\": \"Positive|Neutral|Negative|Angry\", \"summary\": \"one sentence summary\", \"suggestedResponse\": \"draft response if applicable\"}"
+  }, {
+    "role": "user",
+    "content": "From: {{ $json.from }}\nSubject: {{ $json.subject }}\n\n{{ $json.body }}"
+  }],
+  "temperature": 0.3
+}
+
+Parse response:
+const ai = JSON.parse($json.choices[0].message.content);
+
+FAQ AUTO-RESPONSE:
+────────────────────────────────────────────────
+const knowledgeBase = {
+  'pricing': 'Our pricing starts at $X/month...',
+  'refund': 'We offer 30-day money-back guarantee...',
+  'shipping': 'Standard shipping takes 3-5 business days...'
+};
+
+// AI determines FAQ topic
+const topic = ai.suggestedTopic;
+const response = knowledgeBase[topic] || ai.suggestedResponse;
+
+Gmail send:
+{
+  "to": $json.from,
+  "subject": "Re: " + $json.subject,
+  "body": `Hi ${$json.fromName},\n\n${response}\n\nBest regards,\nSupport Team`
+}
+
+URGENT ESCALATION:
+────────────────────────────────────────────────
+If urgency === "Critical" OR sentiment === "Angry":
+
+Slack alert:
+🚨 *URGENT EMAIL* 🚨
+
+From: {{ $json.from }}
+Subject: {{ $json.subject }}
+Sentiment: {{ $json.sentiment }}
+
+Summary: {{ $json.summary }}
+
+[View Email] | [Respond Now]
+
+Also:
+- Create high-priority ticket in support system
+- SMS to on-call support manager
+- Add to urgent queue
+
+PRICING: $3,000-5,000</div>
+            </div>
+
+            <div class="phase">
+                <strong>2. AI Content Generation Pipeline</strong>
+                <div class="code">PROBLEM: Content creation takes 5+ hours per piece
+VALUE: Generate draft content in minutes
+────────────────────────────────────────────────
+
+WORKFLOW:
+[Airtable: New content brief]
+    ↓
+[AI: Research topic]
+    ↓
+[AI: Create outline]
+    ↓
+[AI: Write draft]
+    ↓
+[AI: Generate meta description & title]
+    ↓
+[AI: Create social media versions]
+    ↓
+[Save all to Google Docs]
+    ↓
+[Notify team for review]
+
+AI RESEARCH:
+────────────────────────────────────────────────
+const brief = $json;
+
+// Use Perplexity API or web search
+POST https://api.perplexity.ai/chat/completions
+Body:
+{
+  "model": "sonar",
+  "messages": [{
+    "role": "user",
+    "content": `Research the latest information about: ${brief.topic}. Focus on: ${brief.focus}. Find recent statistics, expert quotes, and trends.`
+  }]
+}
+
+OUTLINE GENERATION:
+────────────────────────────────────────────────
+POST https://api.openai.com/v1/chat/completions
+Body:
+{
+  "model": "gpt-4o",
+  "messages": [{
+    "role": "system",
+    "content": "Create detailed blog post outlines."
+  }, {
+    "role": "user",
+    "content": `Create an outline for: ${brief.title}\nTarget audience: ${brief.audience}\nTone: ${brief.tone}\nResearch: ${research}`
+  }]
+}
+
+DRAFT GENERATION:
+────────────────────────────────────────────────
+For each section in outline:
+
+POST to Claude API:
+{
+  "model": "claude-sonnet-4-20250514",
+  "max_tokens": 2000,
+  "messages": [{
+    "role": "user",
+    "content": `Write section: ${section.title}\nGuidance: ${section.points}\nTone: ${brief.tone}\nLength: 300-500 words`
+  }]
+}
+
+Combine all sections into full draft.
+
+SAVE TO GOOGLE DOCS:
+────────────────────────────────────────────────
+POST https://docs.googleapis.com/v1/documents
+OAuth: Google Docs API
+Body:
+{
+  "title": "{{ $json.title }} [DRAFT]"
+}
+
+Then insert content:
+POST /v1/documents/{{docId}}:batchUpdate
+Body:
+{
+  "requests": [{
+    "insertText": {
+      "location": {"index": 1},
+      "text": "{{ $json.fullDraft }}"
+    }
+  }]
+}
+
+PRICING: $2,500-4,500</div>
+            </div>
+
+            <div class="success">
+                <strong>Template Usage Tips:</strong><br>
+                • Start with these templates, customize for client<br>
+                • Test thoroughly with sample data first<br>
+                • Add error handling to every API call<br>
+                • Document all customizations<br>
+                • Version control with Git<br>
+                • Keep a library of reusable sub-workflows
+            </div>
+
+            <div class="highlight">
+                <strong>Automation Library Value Prop:</strong><br>
+                Tell clients: "I have 50+ pre-built workflow templates. Instead of starting from scratch, I'll customize proven solutions for your needs. Faster delivery, lower cost, better reliability."<br><br>
+                This positions you as experienced and efficient, justifying premium rates.
+            </div>
+        </section>
+
+        <section id="client-success">
+            <h2>Client Success</h2>
+            
+            <h3>Your First 5 Projects Step-by-Step</h3>
+            
+            <div class="phase">
+                <strong>Project 1: Contact Form to CRM ($500-800)</strong>
+                <div class="code">DIFFICULTY: Easy (1 week)
+PERFECT FOR: First paying client
+────────────────────────────────────────────────
+
+CLIENT NEED:
+"Every time someone fills our contact form, we 
+manually copy it to HubSpot. Takes 10 min each."
+
+YOUR SOLUTION:
+Webhook → Clean data → Add to CRM → Notify team
+
+STEP-BY-STEP BUILD:
+────────────────────────────────────────────────
+1. WEBHOOK NODE
+   Path: contact-form-webhook
+   Method: POST
+   
+   Test with webhook.site first to see data structure
+
+2. SET NODE (Clean & Standardize)
+   Fields to create:
+   firstName = {{ $json.first_name?.trim() }}
+   lastName = {{ $json.last_name?.trim() }}
+   email = {{ $json.email?.toLowerCase().trim() }}
+   phone = {{ $json.phone?.replace(/\D/g, '') }}
+   source = "Website Contact Form"
+   submittedAt = {{ $now.toISO() }}
+
+3. IF NODE (Validate Email)
+   Condition: {{ $json.email }} matches regex
+   Pattern: ^[^\s@]+@[^\s@]+\.[^\s@]+$
+   
+   TRUE → Continue
+   FALSE → Log error to Google Sheet
+
+4. HTTP REQUEST (Search HubSpot)
+   URL: https://api.hubapi.com/crm/v3/objects/contacts/search
+   Method: POST
+   Auth: HubSpot OAuth2
+   Body:
+   {
+     "filterGroups": [{
+       "filters": [{
+         "propertyName": "email",
+         "operator": "EQ",
+         "value": "{{ $json.email }}"
+       }]
+     }]
+   }
+
+5. IF NODE (Contact Exists?)
+   {{ $json.results.length > 0 }}
+   
+   TRUE → Update existing contact
+   FALSE → Create new contact
+
+6A. HTTP REQUEST (Create Contact)
+   URL: https://api.hubapi.com/crm/v3/objects/contacts
+   Method: POST
+   Body:
+   {
+     "properties": {
+       "firstname": "{{ $json.firstName }}",
+       "lastname": "{{ $json.lastName }}",
+       "email": "{{ $json.email }}",
+       "phone": "{{ $json.phone }}",
+       "hs_lead_status": "NEW",
+       "lifecyclestage": "lead"
+     }
+   }
+
+6B. HTTP REQUEST (Update Contact)
+   URL: https://api.hubapi.com/.../contacts/{{ $json.contactId }}
+   Method: PATCH
+   Body:
+   {
+     "properties": {
+       "hs_lead_status": "NEW",
+       "last_contact_date": "{{ $now.toFormat('yyyy-MM-dd') }}"
+     }
+   }
+
+7. SLACK NODE (Notify Sales)
+   Channel: #sales-leads
+   Message:
+   🎯 *New Lead from Website*
+   Name: {{ $json.firstName }} {{ $json.lastName }}
+   Email: {{ $json.email }}
+   Phone: {{ $json.phone }}
+   
+   <https://app.hubspot.com/contacts/{{ $json.contactId }}|View in HubSpot>
+
+8. RESPOND TO WEBHOOK
+   Status: 200
+   Body: {"status": "success", "message": "Thank you!"}
+
+TESTING CHECKLIST:
+☐ Test with valid email
+☐ Test with duplicate email (update path)
+☐ Test with invalid email (error path)
+☐ Test with missing fields
+☐ Verify Slack notification received
+☐ Check HubSpot contact created correctly
+
+DELIVERABLES:
+• Working webhook URL
+• Documentation (this workflow explained)
+• 5-min Loom video walkthrough
+• 30 days email support
+
+QUOTE: $500-800
+TIME: 5-8 hours actual work</div>
+            </div>
+
+            <div class="phase">
+                <strong>Project 2: Daily Sales Report ($800-1,200)</strong>
+                <div class="code">DIFFICULTY: Easy-Medium (1-2 weeks)
+PERFECT FOR: E-commerce or SaaS clients
+────────────────────────────────────────────────
+
+CLIENT NEED:
+"Every morning we manually pull yesterday's sales 
+from Shopify and email the team. Takes 30 minutes."
+
+YOUR SOLUTION:
+Schedule → Get orders → Calculate metrics → Email report
+
+STEP-BY-STEP BUILD:
+────────────────────────────────────────────────
+1. SCHEDULE TRIGGER
+   Mode: Cron
+   Expression: 0 8 * * 1-5 (Weekdays 8 AM)
+   Timezone: Client's timezone
+
+2. SET NODE (Date Range)
+   yesterdayStart = {{ $now.minus({days: 1}).startOf('day').toISO() }}
+   yesterdayEnd = {{ $now.minus({days: 1}).endOf('day').toISO() }}
+
+3. HTTP REQUEST (Get Shopify Orders)
+   URL: https://{{shop}}.myshopify.com/admin/api/2024-01/orders.json
+   Query Parameters:
+   created_at_min = {{ $json.yesterdayStart }}
+   created_at_max = {{ $json.yesterdayEnd }}
+   status = any
+   limit = 250
+
+4. CODE NODE (Calculate Metrics)
+   const orders = $input.all();
+   
+   const totalRevenue = orders.reduce((sum, order) => {
+     return sum + parseFloat(order.json.total_price);
+   }, 0);
+   
+   const totalOrders = orders.length;
+   
+   const avgOrderValue = totalRevenue / totalOrders || 0;
+   
+   const topProducts = {};
+   orders.forEach(order => {
+     order.json.line_items.forEach(item => {
+       const name = item.name;
+       topProducts[name] = (topProducts[name] || 0) + item.quantity;
+     });
+   });
+   
+   const sortedProducts = Object.entries(topProducts)
+     .sort((a, b) => b[1] - a[1])
+     .slice(0, 5)
+     .map(([name, qty]) => `${name} (${qty} sold)`);
+   
+   return [{
+     json: {
+       date: $now.minus({days: 1}).toFormat('MMMM dd, yyyy'),
+       totalOrders: totalOrders,
+       totalRevenue: totalRevenue.toFixed(2),
+       avgOrderValue: avgOrderValue.toFixed(2),
+       topProducts: sortedProducts,
+       orders: orders.map(o => o.json) // Keep for details
+     }
+   }];
+
+5. SET NODE (Format for Email)
+   reportHtml = `
+   <h2>📊 Daily Sales Report - {{ $json.date }}</h2>
+   
+   <h3>Summary</h3>
+   <ul>
+     <li><strong>Total Orders:</strong> {{ $json.totalOrders }}</li>
+     <li><strong>Total Revenue:</strong> ${{ $json.totalRevenue }}</li>
+     <li><strong>Avg Order Value:</strong> ${{ $json.avgOrderValue }}</li>
+   </ul>
+   
+   <h3>🔥 Top 5 Products</h3>
+   <ol>
+     {{ $json.topProducts.map(p => '<li>' + p + '</li>').join('') }}
+   </ol>
+   
+   <p style="color: #666; font-size: 12px;">
+   Report generated automatically by n8n
+   </p>
+   `
+
+6. SENDGRID NODE (or Gmail)
+   To: <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="e89b89848d9ba88b878598898691c68b8785">[email&#160;protected]</a>, <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="375a5659565052457754585a4756594e1954585a">[email&#160;protected]</a>
+   Subject: 📊 Daily Sales Report - {{ $json.date }}
+   Body: {{ $json.reportHtml }}
+   Content Type: HTML
+
+OPTIONAL ENHANCEMENTS (+$200-400):
+• Google Sheets: Log daily metrics for trends
+• Slack: Post summary to #sales channel
+• Comparison: Show vs. last week/month
+• Alerts: If revenue < threshold, alert manager
+• Chart: Generate revenue graph image
+
+TESTING:
+• Run manually first (test with last week's date)
+• Verify calculations match Shopify dashboard
+• Check email formatting on mobile
+• Test with zero orders day
+• Confirm timezone is correct
+
+DELIVERABLES:
+• Automated daily report workflow
+• Google Sheet with historical data (optional)
+• Custom report template in client's brand
+• Documentation
+• Training video
+
+QUOTE: $800-1,200 (base) + $200-400 (enhancements)
+TIME: 8-12 hours</div>
+            </div>
+
+            <div class="phase">
+                <strong>Project 3: Lead Enrichment & Routing ($1,500-2,500)</strong>
+                <div class="code">DIFFICULTY: Medium (2-3 weeks)
+PERFECT FOR: B2B companies, agencies
+────────────────────────────────────────────────
+
+CLIENT NEED:
+"Leads from our ads go straight to a sheet. We 
+manually look up company info and assign to sales 
+reps. Takes 1-2 hours daily."
+
+YOUR SOLUTION:
+Form submit → Enrich data → Score lead → Route to rep
+
+STEP-BY-STEP BUILD:
+────────────────────────────────────────────────
+1. WEBHOOK NODE
+   Path: lead-intake
+   Method: POST
+
+2. SET NODE (Extract Data)
+   name = {{ $json.name }}
+   email = {{ $json.email }}
+   company = {{ $json.company }}
+   website = {{ $json.website }}
+
+3. HTTP REQUEST (Email Validation - Hunter.io)
+   URL: https://api.hunter.io/v2/email-verifier
+   Query:
+   email = {{ $json.email }}
+   api_key = {{ $credentials.hunter.apiKey }}
+   
+   Extract:
+   emailScore = {{ $json.data.score }}
+   emailStatus = {{ $json.data.status }}
+
+4. IF NODE (Valid Email?)
+   {{ $json.emailStatus === 'valid' }}
+   FALSE → Send to "invalid leads" sheet, stop
+   TRUE → Continue
+
+5. HTTP REQUEST (Company Enrichment - Clearbit)
+   URL: https://company.clearbit.com/v2/companies/find
+   Query: domain = {{ $json.website }}
+   Headers: Authorization: Bearer {{ $credentials.clearbit }}
+   
+   Extract:
+   companySize = {{ $json.metrics.employees }}
+   industry = {{ $json.category.industry }}
+   revenue = {{ $json.metrics.estimatedAnnualRevenue }}
+   location = {{ $json.geo.city }}, {{ $json.geo.state }}
+
+6. CODE NODE (Lead Scoring)
+   let score = 0;
+   const data = $input.item.json;
+   
+   // Email quality
+   if (data.emailScore > 90) score += 20;
+   else if (data.emailScore > 70) score += 10;
+   
+   // Company size
+   if (data.companySize > 500) score += 30;
+   else if (data.companySize > 100) score += 20;
+   else if (data.companySize > 20) score += 10;
+   
+   // Revenue
+   if (data.revenue > 10000000) score += 30;
+   else if (data.revenue > 1000000) score += 15;
+   
+   // Target industries
+   const targetIndustries = ['Technology', 'Software', 'SaaS'];
+   if (targetIndustries.includes(data.industry)) score += 20;
+   
+   // Determine priority
+   let priority = 'Low';
+   if (score >= 70) priority = 'High';
+   else if (score >= 40) priority = 'Medium';
+   
+   return [{
+     json: {
+       ...data,
+       leadScore: score,
+       priority: priority
+     }
+   }];
+
+7. SWITCH NODE (Route by Priority)
+   Expression: {{ $json.priority }}
+   Outputs:
+   0: "High"
+   1: "Medium"
+   2: "Low"
+
+8A. HTTP REQUEST (High Priority → Senior Rep)
+   URL: https://api.hubspot.com/.../contacts
+   Body:
+   {
+     "properties": {
+       "firstname": "{{ $json.name.split(' ')[0] }}",
+       "lastname": "{{ $json.name.split(' ')[1] }}",
+       "email": "{{ $json.email }}",
+       "company": "{{ $json.company }}",
+       "lead_score": "{{ $json.leadScore }}",
+       "hs_lead_status": "NEW",
+       "hubspot_owner_id": "123456" // Senior rep ID
+     }
+   }
+
+8B. SLACK (High Priority Alert)
+   Channel: @senior-sales-rep (DM)
+   Message:
+   🔥 *HIGH PRIORITY LEAD*
+   
+   Name: {{ $json.name }}
+   Company: {{ $json.company }} ({{ $json.companySize }} employees)
+   Email: {{ $json.email }}
+   Score: {{ $json.leadScore }}/100
+   
+   Industry: {{ $json.industry }}
+   Location: {{ $json.location }}
+   
+   <CRM Link|Act Now!>
+
+8C. EMAIL (Medium/Low Priority)
+   Assign to general pool, daily digest
+
+9. GOOGLE SHEETS (Log All Leads)
+   Append row with all data for tracking
+
+OPTIONAL FEATURES (+$500-1000):
+• AI summary using GPT (company overview)
+• LinkedIn profile lookup
+• Previous interaction history check
+• Automatic email sequence based on score
+• SMS alert for ultra-high scores
+
+TESTING:
+• Test with known valid emails
+• Test with invalid/disposable emails
+• Verify scoring logic with edge cases
+• Check routing to correct reps
+• Monitor enrichment API costs
+
+DELIVERABLES:
+• Lead enrichment & routing workflow
+• Scoring criteria documentation
+• Rep assignment logic
+• Lead tracking dashboard (Google Sheets)
+• Training for sales team
+
+QUOTE: $1,500-2,500
+TIME: 15-25 hours</div>
+            </div>
+
+            <div class="phase">
+                <strong>Project 4: E-commerce Order Automation ($2,000-3,500)</strong>
+                <div class="code">DIFFICULTY: Medium-Hard (3-4 weeks)
+PERFECT FOR: Shopify/WooCommerce stores
+────────────────────────────────────────────────
+
+CLIENT NEED:
+"When orders come in, we manually: create shipping 
+labels, update inventory in our warehouse sheet, 
+send tracking emails, and log in accounting. 
+2-3 hours per day."
+
+YOUR SOLUTION:
+New order → Process payment → Ship → Notify → Log
+
+STEP-BY-STEP BUILD:
+────────────────────────────────────────────────
+1. SHOPIFY WEBHOOK (Order Created)
+   In Shopify: Settings → Notifications → Webhooks
+   Event: order/create
+   URL: Your n8n webhook
+   
+   In n8n:
+   Webhook Node
+   Path: shopify-orders
+   Method: POST
+
+2. SET NODE (Extract Order Details)
+   orderId = {{ $json.id }}
+   orderNumber = {{ $json.order_number }}
+   customerName = {{ $json.customer.first_name }} {{ $json.customer.last_name }}
+   customerEmail = {{ $json.customer.email }}
+   shippingAddress = {{ JSON.stringify($json.shipping_address) }}
+   items = {{ JSON.stringify($json.line_items) }}
+   total = {{ $json.total_price }}
+   paymentStatus = {{ $json.financial_status }}
+
+3. IF NODE (Payment Confirmed?)
+   {{ $json.paymentStatus === 'paid' }}
+   FALSE → Send to manual review queue
+   TRUE → Continue
+
+4. SWITCH NODE (Product Type)
+   Check first item type:
+   {{ $json.line_items[0].product_type }}
+   
+   0: "Physical" → Shipping workflow
+   1: "Digital" → Digital delivery workflow
+
+── PHYSICAL PRODUCT BRANCH ──
+
+5A. HTTP REQUEST (Create Shipstation Order)
+   URL: https://ssapi.shipstation.com/orders/createorder
+   Method: POST
+   Auth: Basic (ShipStation API key)
+   Body:
+   {
+     "orderNumber": "{{ $json.orderNumber }}",
+     "orderDate": "{{ $now.toISO() }}",
+     "orderStatus": "awaiting_shipment",
+     "customerUsername": "{{ $json.customerEmail }}",
+     "customerEmail": "{{ $json.customerEmail }}",
+     "billTo": { /* address details */ },
+     "shipTo": {{ $json.shippingAddress }},
+     "items": {{ $json.items.map(i => ({
+       name: i.name,
+       quantity: i.quantity,
+       sku: i.sku
+     })) }}
+   }
+
+6A. WAIT NODE
+   Wait for: Webhook (from ShipStation when shipped)
+   Max wait: 48 hours
+
+7A. HTTP REQUEST (Get Tracking Info)
+   URL: https://ssapi.shipstation.com/shipments
+   Query: orderId={{ $json.orderId }}
+
+8A. SENDGRID (Tracking Email)
+   To: {{ $json.customerEmail }}
+   Template: Branded shipping notification
+   Variables:
+   customerName: {{ $json.customerName }}
+   orderNumber: {{ $json.orderNumber }}
+   trackingNumber: {{ $json.trackingNumber }}
+   carrier: {{ $json.carrierCode }}
+   trackingUrl: {{ $json.trackingUrl }}
+
+── DIGITAL PRODUCT BRANCH ──
+
+5B. CODE NODE (Generate License Key)
+   const crypto = require('crypto');
+   const licenseKey = crypto.randomBytes(16).toString('hex').toUpperCase();
+   
+   return [{
+     json: {
+       ...$input.item.json,
+       licenseKey: licenseKey
+     }
+   }];
+
+6B. SENDGRID (Digital Delivery Email)
+   To: {{ $json.customerEmail }}
+   Template: Digital product delivery
+   Variables:
+   productName: {{ $json.line_items[0].name }}
+   licenseKey: {{ $json.licenseKey }}
+   downloadUrl: {{ $json.line_items[0].download_url }}
+
+── BOTH BRANCHES MERGE ──
+
+9. GOOGLE SHEETS (Update Inventory)
+   Sheet: Warehouse Inventory
+   Operation: Lookup and update
+   For each item:
+   - Find SKU row
+   - Decrease quantity
+   - Add note: "Order #{{ $json.orderNumber }}"
+
+10. HTTP REQUEST (QuickBooks - Create Invoice)
+   URL: https://quickbooks.api.intuit.com/v3/company/.../invoice
+   OAuth: QuickBooks OAuth2
+   Body:
+   {
+     "Line": [
+       {{ $json.line_items.map(item => ({
+         "Amount": item.price,
+         "DetailType": "SalesItemLineDetail",
+         "SalesItemLineDetail": {
+           "ItemRef": {"value": item.sku},
+           "Qty": item.quantity
+         }
+       })) }}
+     ],
+     "CustomerRef": {"value": "{{ $json.customerId }}"}
+   }
+
+11. SLACK (Internal Notification)
+   Channel: #orders
+   Message:
+   ✅ Order #{{ $json.orderNumber }} processed
+   Customer: {{ $json.customerName }}
+   Total: ${{ $json.total }}
+   Type: {{ $json.productType }}
+   Status: {{ $json.shippingStatus ?? 'Digital - Delivered' }}
+
+ERROR HANDLING:
+Add error catching at each API call:
+- ShipStation fails → Manual review + alert
+- Email fails → Retry 3x, then manual
+- Inventory update fails → Log for review
+- QuickBooks fails → Queue for retry
+
+TESTING:
+• Create test orders in Shopify
+• Verify inventory deduction
+• Check email delivery
+• Confirm accounting sync
+• Test both product types
+• Test payment failures
+
+DELIVERABLES:
+• Complete order processing automation
+• Inventory tracking system
+• Email templates (branded)
+• Error logging & monitoring
+• Admin dashboard for failed orders
+• 30-min training session
+
+QUOTE: $2,000-3,500
+TIME: 25-40 hours</div>
+            </div>
+
+            <div class="phase">
+                <strong>Project 5: AI Customer Support Assistant ($3,000-5,000)</strong>
+                <div class="code">DIFFICULTY: Hard (4-6 weeks)
+BEST FOR: After 4-5 successful projects, 2026 hot topic
+────────────────────────────────────────────────
+
+CLIENT NEED:
+"We get 100+ support emails daily. 80% are 
+repetitive questions. We spend 4 hours/day 
+answering the same things."
+
+YOUR SOLUTION:
+Email arrives → AI categorizes → AI drafts response
+→ Human reviews → Send
+
+STEP-BY-STEP BUILD:
+────────────────────────────────────────────────
+1. GMAIL TRIGGER (or Email IMAP)
+   Trigger: On new email
+   Label: <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="fb888e8b8b94898fbb9894968b9a9582d5989496">[email&#160;protected]</a> inbox
+   Check every: 5 minutes
+
+2. SET NODE (Extract Email Data)
+   from = {{ $json.headers.from }}
+   subject = {{ $json.headers.subject }}
+   body = {{ $json.textPlain }}
+   threadId = {{ $json.threadId }}
+   receivedAt = {{ $now.toISO() }}
+
+3. HTTP REQUEST (Check Customer History - CRM)
+   URL: https://api.hubspot.com/.../search
+   Search by email for previous tickets/purchases
+
+4. CODE NODE (Prepare AI Context)
+   const context = {
+     customerEmail: $json.from,
+     subject: $json.subject,
+     message: $json.body,
+     previousTickets: $json.crmHistory?.tickets || [],
+     previousPurchases: $json.crmHistory?.purchases || [],
+     customerTier: $json.crmHistory?.tier || 'standard'
+   };
+   
+   const prompt = `You are a customer support agent for [Company].
+   
+   Customer context:
+   - Tier: ${context.customerTier}
+   - Previous tickets: ${context.previousTickets.length}
+   - Recent purchases: ${context.previousPurchases.map(p => p.product).join(', ')}
+   
+   Customer's email:
+   Subject: ${context.subject}
+   Message: ${context.message}
+   
+   Please:
+   1. Categorize this request: [Billing, Technical, General, Complaint]
+   2. Determine urgency: [Low, Medium, High, Critical]
+   3. Draft a helpful, empathetic response
+   4. Include relevant help article links if applicable
+   
+   Format your response as JSON:
+   {
+     "category": "...",
+     "urgency": "...",
+     "response": "...",
+     "suggestedArticles": [...]
+   }`;
+   
+   return [{json: {context, prompt}}];
+
+5. HTTP REQUEST (OpenAI GPT-4)
+   URL: https://api.openai.com/v1/chat/completions
+   Method: POST
+   Headers:
+   Authorization: Bearer {{ $credentials.openai.apiKey }}
+   Body:
+   {
+     "model": "gpt-4o",
+     "messages": [
+       {"role": "system", "content": "You are a helpful support agent."},
+       {"role": "user", "content": "{{ $json.prompt }}"}
+     ],
+     "temperature": 0.7
+   }
+   
+   Extract:
+   aiResponse = {{ JSON.parse($json.choices[0].message.content) }}
+
+6. SET NODE (Parse AI Response)
+   category = {{ $json.aiResponse.category }}
+   urgency = {{ $json.aiResponse.urgency }}
+   draftResponse = {{ $json.aiResponse.response }}
+   articles = {{ JSON.stringify($json.aiResponse.suggestedArticles) }}
+
+7. SWITCH NODE (Route by Urgency)
+   Expression: {{ $json.urgency }}
+   0: "Critical" → Immediate human review
+   1: "High" → Priority queue
+   2: "Medium" → Standard review queue
+   3: "Low" → Auto-send (if category is "General")
+
+── CRITICAL/HIGH PRIORITY PATH ──
+
+8A. SLACK (Alert Support Team)
+   Channel: @support-manager (DM)
+   Message:
+   🚨 *{{ $json.urgency.toUpperCase() }} PRIORITY TICKET*
+   
+   From: {{ $json.from }}
+   Subject: {{ $json.subject }}
+   Category: {{ $json.category }}
+   
+   *Customer Message:*
+   {{ $json.body.substring(0, 200) }}...
+   
+   *AI Draft Response:*
+   {{ $json.draftResponse }}
+   
+   <Review Link|Review & Send>
+
+8B. GOOGLE SHEETS (Log for Review)
+   Append: Urgent tickets sheet
+   Include: All data + AI response
+
+── MEDIUM PRIORITY PATH ──
+
+9A. GOOGLE SHEETS (Review Queue)
+   Append to: Daily review queue
+   Status: "Pending Review"
+
+── LOW PRIORITY / AUTO-SEND PATH ──
+
+10. CODE NODE (Finalize Response)
+   const signature = `
+   
+   Best regards,
+   The [Company] Support Team
+   
+   ---
+   📚 Helpful articles:
+   ${$json.articles.map(a => `• ${a.title}: ${a.url}`).join('\n')}
+   
+   Need more help? Reply to this email.
+   `;
+   
+   return [{
+     json: {
+       finalResponse: $json.draftResponse + signature
+     }
+   }];
+
+11. GMAIL (Send Reply)
+   To: {{ $json.from }}
+   Subject: Re: {{ $json.subject }}
+   Body: {{ $json.finalResponse }}
+   In Reply To: {{ $json.threadId }}
+
+12. HTTP REQUEST (Update CRM)
+   Create support ticket record with:
+   - Customer email
+   - Category
+   - AI-generated or human-sent
+   - Response time
+   - Resolution status
+
+── ALL PATHS MERGE ──
+
+13. GOOGLE SHEETS (Analytics Log)
+   Track:
+   - Timestamp
+   - Category
+   - Urgency
+   - Auto-sent vs reviewed
+   - Response time
+   - Customer tier
+
+SAFETY FEATURES:
+• Never auto-send billing/refund requests
+• Never auto-send complaints
+• Human review for first-time customers
+• Confidence threshold: If AI uncertain, flag for review
+• Daily digest of all auto-sent emails
+
+MONITORING:
+• Track auto-send accuracy (follow-up rate)
+• Customer satisfaction scores
+• Time saved per day
+• Categories distribution
+• Escalation rate
+
+OPTIONAL ENHANCEMENTS (+$1,000-2,000):
+• Sentiment analysis (detect angry customers)
+• Knowledge base integration (RAG)
+• Multi-language support
+• Voice-to-text for phone support
+• Customer satisfaction survey after resolution
+
+DELIVERABLES:
+• AI email assistant workflow
+• Review queue dashboard
+• Analytics tracking sheet
+• Custom prompt templates
+• Safety rules documentation
+• 2-week trial period with monitoring
+• Training for support team
+
+QUOTE: $3,000-5,000 (base) + $1,000-2,000 (enhancements)
+TIME: 40-60 hours
+
+SUCCESS METRICS TO SHOW CLIENT:
+"Reduced response time from 4 hours to 15 minutes"
+"Auto-resolved 60% of general inquiries"
+"Saved 2.5 hours per day (650 hrs/year)"
+"96% accuracy on auto-sent responses"</div>
+            </div>
+
+            <h3>Discovery Call Scripts</h3>
+
+            <div class="phase">
+                <strong>Opening (First 2 Minutes)</strong>
+                <div class="code">YOU: "Hi [Name], thanks for taking the time to chat. 
+Before we dive in, I did some quick research on 
+[Company] and saw you're in [industry]. Just to 
+make sure I'm prepared - what's your role there?"
+
+THEM: [Answers]
+
+YOU: "Perfect. So you mentioned in your form that 
+you're interested in automating [X]. I'd love to 
+understand exactly what that looks like for you 
+day-to-day. Can you walk me through the current 
+process, start to finish?"
+
+────────────────────────────────────────────────
+WHY THIS WORKS:
+• Shows you did homework (builds credibility)
+• Gets them talking (people love explaining their problems)
+• Gives you specific context, not generic pain points</div>
+            </div>
+
+            <div class="phase">
+                <strong>Discovery Questions (Next 15-20 Minutes)</strong>
+                <div class="code">UNDERSTAND THE PAIN:
+────────────────────────────────────────────────
+"How much time does this take you each week?"
+
+"What happens if this doesn't get done on time?"
+
+"Have you tried any solutions so far? What didn't work?"
+
+"On a scale of 1-10, how painful is this problem?"
+
+QUANTIFY THE IMPACT:
+────────────────────────────────────────────────
+"How many [orders/leads/emails] do you process per day?"
+
+"What's your team's hourly rate? (Or: What do you 
+pay the person doing this?)"
+
+"If we saved you 10 hours a week, what would you 
+do with that time?"
+
+TECHNICAL ASSESSMENT:
+────────────────────────────────────────────────
+"What tools do you currently use for this?" 
+(List: CRM, spreadsheets, email, etc.)
+
+"Do these tools have APIs or integrations?"
+
+"Who manages your tech stack? Would they need to 
+be involved in this project?"
+
+"Any security or compliance requirements I should 
+know about?"
+
+DECISION-MAKING:
+────────────────────────────────────────────────
+"Who else needs to approve this?"
+
+"What's your timeline? Is there a specific 
+deadline driving this?"
+
+"What's your budget range for solving this?"
+
+"If I can show you a solution that saves [X hours] 
+and costs [Y amount], would that work for you?"
+
+────────────────────────────────────────────────
+PRO TIPS:
+• Let them talk 70% of the time
+• Take notes (visible if video call)
+• Use their exact words in your proposal
+• If they dodge budget question: "I ask because I 
+  want to propose something that fits. Are we 
+  talking hundreds, thousands, or tens of thousands?"</div>
+            </div>
+
+            <div class="phase">
+                <strong>Handling Objections</strong>
+                <div class="code">OBJECTION 1: "Can't we just use Zapier?"
+────────────────────────────────────────────────
+YOU: "You could! Zapier's great for simple tasks. 
+The reason my clients choose n8n is [pick relevant]:
+• Complex logic: If/then conditions, multi-step
+• Cost: n8n scales better (no per-task fees)
+• Custom integrations: Can connect anything
+• You own it: Workflows are yours, not locked in
+
+For what you described, Zapier would cost you 
+$[estimate] per month. With n8n, it's a one-time 
+build of $[price], then just hosting ($20/mo). 
+Makes sense?"
+
+OBJECTION 2: "That seems expensive"
+────────────────────────────────────────────────
+YOU: "I get it - let me break down the math. You 
+said this takes [X] hours per week, right? That's 
+[Y] hours per year. At $[hourly rate], you're 
+spending $[annual cost] on this task.
+
+My solution costs $[your price]. You'd break even 
+in [months], then save $[amount] every year after. 
+Plus, you get to focus on [higher-value work].
+
+Does that ROI make sense?"
+
+OBJECTION 3: "We might build this in-house later"
+────────────────────────────────────────────────
+YOU: "That's fair. How soon do you think you'd 
+start on that? [They usually say 'not sure']
+
+The way I see it, you have two options:
+1. Wait 6-12 months, then invest months of dev time
+2. Have this working in 2 weeks, start saving time now
+
+My clients often use my n8n workflows as a bridge. 
+If you do build in-house later, you'll have a 
+working prototype to copy. Win-win?"
+
+OBJECTION 4: "I need to think about it"
+────────────────────────────────────────────────
+YOU: "Absolutely. What specific aspect do you need 
+to think through? [Budget, timeline, approval?]
+
+[They answer]
+
+Here's what I'll do: I'll send you a detailed 
+proposal with pricing, timeline, and expected ROI. 
+Can we schedule 15 minutes next week to discuss 
+any questions?
+
+Does [specific day/time] work?"
+
+────────────────────────────────────────────────
+OBJECTION PREVENTION:
+Include ROI calculator in your proposal
+Offer payment plans for larger projects
+Provide 2-3 tier options (good/better/best)
+Share testimonials from similar clients</div>
+            </div>
+
+            <div class="phase">
+                <strong>Closing the Call (Last 5 Minutes)</strong>
+                <div class="code">SUMMARIZE & CONFIRM:
+────────────────────────────────────────────────
+YOU: "Great, let me make sure I got everything:
+
+You're currently spending [X hours] per [week/day] 
+on [process]. This involves [list tools/steps]. 
+Your main pain points are [repeat their words].
+
+You'd like to automate this to save time and 
+[reduce errors/scale up/free up your team]. Your 
+timeline is [X], and budget range is around [Y].
+
+Does that sound right?"
+
+SET NEXT STEPS:
+────────────────────────────────────────────────
+YOU: "Perfect. Here's what happens next:
+
+1. I'll send you a detailed proposal by [date] 
+   with exact pricing, timeline, and deliverables.
+
+2. We can hop on a quick call to review any 
+   questions [suggest specific time].
+
+3. If everything looks good, we'll schedule a 
+   kickoff for [date range].
+
+Sound like a plan?"
+
+THEM: "Yes"
+
+YOU: "Awesome. One last question - is there anyone 
+else who should review the proposal with you?"
+
+[If yes: Get their email, send to both]
+
+────────────────────────────────────────────────
+CONFIDENCE STATEMENT:
+YOU: "I've built [X] similar workflows for clients 
+in [industry]. I'm confident we can solve this and 
+get you up and running in [timeline]. Looking 
+forward to working together!"
+
+────────────────────────────────────────────────
+EMAIL FOLLOW-UP (Send within 2 hours):
+
+Subject: Great chatting - [Company] Automation Proposal
+
+Hi [Name],
+
+Thanks for the time today! I enjoyed learning about 
+[specific thing they mentioned].
+
+As promised, I'm working on your proposal and will 
+have it to you by [date]. It'll include:
+• Detailed solution overview
+• Pricing & timeline
+• Expected ROI calculation
+• Next steps
+
+In the meantime, here's a quick [case study/example] 
+from a similar project I did for [industry]:
+[Link]
+
+Let me know if any questions come up!
+
+Best,
+[Your name]
+
+P.S. - I penciled in [date/time] for our follow-up 
+call. Does that still work?</div>
+            </div>
+
+            <h3>Client Communication Templates</h3>
+
+            <div class="phase">
+                <strong>Kickoff Email</strong>
+                <div class="code">Subject: 🚀 Let's Get Started - [Project Name]
+
+Hi [Client],
+
+Excited to kick off your [workflow description] 
+automation! Here's what to expect:
+
+📅 TIMELINE
+Week 1: [Milestone 1]
+Week 2: [Milestone 2]
+Week 3: Review & refinements
+Week 4: Launch & training
+
+✅ WHAT I NEED FROM YOU
+By [date]:
+1. Access to [App 1]: [Instructions]
+2. Access to [App 2]: [Instructions]
+3. Sample data: [What you need]
+
+Optional but helpful:
+• Examples of edge cases
+• List of stakeholders to train
+
+📞 CHECK-INS
+We'll have quick 15-min syncs:
+• [Date 1] - Progress update
+• [Date 2] - Review session
+• [Date 3] - Final walkthrough
+
+Feel free to email me anytime with questions!
+
+Best,
+[Your Name]
+
+---
+⏰ Action needed: Please grant access by [date] so 
+we stay on schedule.</div>
+            </div>
+
+            <div class="phase">
+                <strong>Weekly Status Update</strong>
+                <div class="code">Subject: Week [X] Update - [Project Name]
+
+Hi [Client],
+
+Quick update on your automation project:
+
+✅ COMPLETED THIS WEEK
+• [Specific accomplishment 1]
+• [Specific accomplishment 2]
+• [Specific accomplishment 3]
+
+🔄 IN PROGRESS
+• [Current work item]
+• [Expected completion: date]
+
+⏭️ NEXT WEEK
+• [Upcoming milestone]
+• [What you're working on]
+
+⚠️ BLOCKERS (if any)
+• [Blocker]: [What you need from client]
+
+📊 PROGRESS: [X]% complete (on track for [date])
+
+Any questions or concerns? Let me know!
+
+Best,
+[Your Name]
+
+---
+[Optional: Screenshot of workflow progress]</div>
+            </div>
+
+            <div class="phase">
+                <strong>Delay Notification</strong>
+                <div class="code">Subject: [Project Name] - Timeline Update
+
+Hi [Client],
+
+I wanted to give you a heads up on our timeline.
+
+SITUATION:
+[Explain what happened - API limitation, unexpected 
+complexity, waiting on third party, etc.]
+
+IMPACT:
+This will push our completion date from [original] 
+to [new date] - about [X] days.
+
+WHAT I'M DOING:
+[How you're addressing it - found workaround, 
+escalated with vendor, building alternative solution]
+
+YOUR OPTIONS:
+1. Proceed with new timeline (recommended)
+2. Simplify scope to hit original date
+3. [Other option if applicable]
+
+I apologize for the delay and appreciate your 
+patience. The good news: [silver lining - better 
+solution, more robust, etc.]
+
+Let me know which option works best for you.
+
+Best,
+[Your Name]
+
+P.S. - I'm not billing for the extra time this 
+caused. [Only say if true and appropriate]</div>
+            </div>
+
+            <div class="phase">
+                <strong>Revision Request Handling</strong>
+                <div class="code">Subject: Re: Change Request - [Specific change]
+
+Hi [Client],
+
+Thanks for the feedback! Let me address your request:
+
+YOUR REQUEST:
+[Restate what they asked for]
+
+MY UNDERSTANDING:
+[Clarify if needed - prevents scope creep]
+
+ASSESSMENT:
+• Included in original scope: [Yes/No]
+• Estimated time: [X hours]
+• Impact on timeline: [X days]
+• Additional cost: $[Amount] or "No charge"
+
+If this is a minor tweak (under scope), I'm happy 
+to include it at no extra cost.
+
+If this is a larger change, we have two options:
+1. Add to current project: $[X], pushes date by [Y]
+2. Phase 2 enhancement: Build after launch
+
+Which would you prefer?
+
+Best,
+[Your Name]
+
+────────────────────────────────────────────────
+WHY THIS WORKS:
+• Acknowledges their request positively
+• Clarifies scope (protects you)
+• Gives them control (choose option)
+• Sets clear expectations on cost/time</div>
+            </div>
+
+            <div class="phase">
+                <strong>Project Completion Email</strong>
+                <div class="code">Subject: 🎉 [Project Name] is LIVE!
+
+Hi [Client],
+
+Great news - your [workflow description] automation 
+is officially live and running!
+
+📦 WHAT YOU RECEIVED
+• [Deliverable 1]
+• [Deliverable 2]
+• [Deliverable 3]
+• [Training video/documentation link]
+
+🎯 EXPECTED RESULTS
+Based on our testing:
+• Time saved: [X] hours per [week/month]
+• Annual savings: $[Y]
+• Error reduction: [Z]%
+
+👀 MONITORING
+For the next 30 days:
+• I'll monitor for any issues
+• Email me anytime with questions
+• Minor tweaks included at no charge
+
+📚 RESOURCES
+• Documentation: [Link]
+• Training video: [Link]
+• Support: [Your email]
+
+🙏 QUICK FAVOR
+If you're happy with the results, I'd love a 
+testimonial for my portfolio. Just reply with a 
+sentence or two about your experience!
+
+Also, if you know anyone who could use automation 
+help, I'd appreciate the referral. I offer a [X]% 
+discount for referrals.
+
+Thanks for trusting me with this project!
+
+Best,
+[Your Name]
+
+P.S. - Here's the final invoice: [Link/attachment]</div>
+            </div>
+
+            <h3>Pricing Calculator</h3>
+
+            <div class="phase">
+                <strong>Time Estimation Formula</strong>
+                <div class="code">BASE TIME CALCULATION:
+────────────────────────────────────────────────
+1. Count integrations/apps: [X] × 2 hours
+2. Count decision points (IF nodes): [Y] × 1 hour
+3. Count complex transformations: [Z] × 2 hours
+4. Data validation & error handling: +4 hours
+5. Testing all scenarios: +4 hours
+6. Documentation: +3 hours
+7. Client training/handoff: +2 hours
+
+SUBTOTAL: [Sum] hours
+
+COMPLEXITY MULTIPLIERS:
+• First-time integration: +50%
+• Custom authentication: +3 hours
+• Requires custom code: +30%
+• External API limitations: +20%
+• Multiple approval workflows: +40%
+
+ADJUSTED TOTAL: [Hours]
+
+BUFFER: Add 30% for unknowns
+FINAL ESTIMATE: [Hours] × 1.3
+
+────────────────────────────────────────────────
+EXAMPLE:
+
+Simple contact form → CRM:
+• 2 apps × 2 hrs = 4 hrs
+• 1 IF node × 1 hr = 1 hr
+• Base overhead = 13 hrs
+Subtotal: 18 hrs
+Buffer: 18 × 1.3 = 23 hrs
+
+At $80/hr = $1,840
+Round to: $1,800-2,000 quote</div>
+            </div>
+
+            <div class="phase">
+                <strong>Pricing Tiers by Experience</strong>
+                <div class="code">BEGINNER (0-6 months):
+────────────────────────────────────────────────
+Hourly: $50-80/hr
+Project: Cost-plus 30% margin
+
+Example:
+20 hours estimated × $60/hr = $1,200
+Add 30% margin = $1,560
+Quote: $1,500-1,800
+
+INTERMEDIATE (6-18 months):
+────────────────────────────────────────────────
+Hourly: $80-150/hr
+Project: Value-based pricing
+
+Example:
+Saves client 10 hrs/week × $50/hr = $500/week
+Annual value: $26,000
+Your price: 15-25% of first year value
+Quote: $4,000-6,500
+
+ADVANCED (18+ months):
+────────────────────────────────────────────────
+Hourly: $150-300/hr
+Project: Value-based + retainer upsell
+
+Example:
+Saves client 20 hrs/week × $75/hr = $1,500/week
+Annual value: $78,000
+Your price: 20-30% of first year value
+Initial build: $15,000-20,000
+Monthly retainer: $2,500/mo for ongoing optimization</div>
+            </div>
+
+            <div class="phase">
+                <strong>Quick Pricing Reference by Project Type</strong>
+                <div class="code">SIMPLE (1 week, 8-15 hours):
+────────────────────────────────────────────────
+• Contact form → CRM: $500-1,200
+• Email automation: $600-1,000
+• Slack notifications: $400-800
+• Simple data sync: $800-1,500
+
+MEDIUM (2-3 weeks, 15-30 hours):
+────────────────────────────────────────────────
+• Multi-step workflows: $1,500-3,000
+• Scheduled reports: $1,000-2,500
+• Lead routing/scoring: $2,000-4,000
+• Inventory sync: $2,500-4,500
+
+COMPLEX (3-6 weeks, 30-60 hours):
+────────────────────────────────────────────────
+• E-commerce automation: $3,000-7,000
+• CRM integration suite: $4,000-8,000
+• Multi-system sync: $5,000-10,000
+• AI-powered workflows: $4,000-8,000
+
+ENTERPRISE (6+ weeks, 60+ hours):
+────────────────────────────────────────────────
+• Full business automation: $10,000-30,000
+• Custom integrations: $15,000-40,000
+• Multi-department systems: $20,000-50,000+</div>
+            </div>
+
+            <div class="phase">
+                <strong>ROI Calculator for Client Presentations</strong>
+                <div class="code">CALCULATE CLIENT'S CURRENT COST:
+────────────────────────────────────────────────
+Time spent on task: [X] hours per [week/month]
+Employee hourly rate: $[Y]/hr
+(If they don't know: use $40-75 for most roles)
+
+Monthly cost = [X hrs] × 4.3 weeks × $[Y]
+Annual cost = Monthly × 12
+
+CALCULATE YOUR SOLUTION VALUE:
+────────────────────────────────────────────────
+Time saved: [X] hours per [period]
+Annual time saved: [X] × 52 weeks (or × 12 months)
+Annual savings: [Hours saved] × $[hourly rate]
+
+Your price: $[Z]
+Payback period: $[Z] / (Annual savings / 12) = [M] months
+3-year value: (Annual savings × 3) - $[Z]
+
+────────────────────────────────────────────────
+EXAMPLE PRESENTATION:
+
+Current Situation:
+• 15 hours/week on manual data entry
+• Employee cost: $50/hr
+• Monthly cost: 15 × 4.3 × $50 = $3,225
+• Annual cost: $38,700
+
+With Automation:
+• Reduces to 1 hour/week (monitoring)
+• Time saved: 14 hrs/week = 728 hrs/year
+• Annual savings: 728 × $50 = $36,400
+
+Investment:
+• One-time build: $5,000
+• Monthly hosting: $50
+
+ROI:
+• Payback: 1.6 months
+• Year 1 net: $36,400 - $5,000 - $600 = $30,800
+• 3-year value: $109,200 - $5,000 - $1,800 = $102,400
+
+────────────────────────────────────────────────
+Present this in your proposal as a simple table or 
+chart. Visual ROI seals deals.</div>
+            </div>
+
+            <div class="success">
+                <strong>Pricing Confidence Tips:</strong><br>
+                • Always quote a range ($2,000-2,500) not exact<br>
+                • Present 3 tiers: Good/Better/Best<br>
+                • Anchor high: "Complex builds like this run $5K-8K. For you, I can do $4,500."<br>
+                • Never apologize for your price<br>
+                • If they say "too expensive": Show ROI math<br>
+                • Offer payment plans: 50% upfront, 50% at completion<br>
+                • For large projects: 33% / 33% / 34% at milestones
+            </div>
+
+            <div class="highlight">
+                <strong>When to Walk Away from a Project:</strong><br>
+                🚩 Client asks for spec work before hiring<br>
+                🚩 Budget is 50%+ below market rate<br>
+                🚩 Scope keeps changing in discovery call<br>
+                🚩 They want immediate start with no deposit<br>
+                🚩 Red flags about payment history<br>
+                🚩 Unrealistic timeline demands<br>
+                🚩 "We'll have more work if this goes well" (vague promise)<br><br>
+                Your time is valuable. Bad clients cost more than they pay.
+            </div>
+        </section>
+
+        <section id="technical">
+            <h2>Technical Foundations</h2>
+            
+            <h3>n8n Nodes Masterclass</h3>
+            
+            <div class="phase">
+                <strong>1. HTTP Request Node (Most Important)</strong>
+                <div class="code">USE: Connect to any API, fetch data, send data
+────────────────────────────────────────────────
+BASIC GET REQUEST:
+Method: GET
+URL: https://api.example.com/users/{{ $json.userId }}
+Authentication: Predefined Credential
+Headers:
+  Content-Type: application/json
+
+POST REQUEST WITH BODY:
+Method: POST
+URL: https://api.example.com/contacts
+Body Content Type: JSON
+Body:
+{
+  "name": "{{ $json.name }}",
+  "email": "{{ $json.email }}",
+  "tags": {{ JSON.stringify($json.tags) }}
+}
+
+QUERY PARAMETERS:
+URL: https://api.example.com/search
+Query Parameters:
+  q = {{ $json.searchTerm }}
+  limit = 50
+  page = {{ $json.pageNumber }}
+
+HANDLE PAGINATION:
+Enable "Pagination" option
+Next URL: {{ $response.body.next_page }}
+Complete when: {{ !$response.body.has_more }}
+
+COMMON SETTINGS:
+• Response Format: JSON (auto-parse)
+• Timeout: 30000 (30 seconds)
+• Retry on Fail: 3 times
+• Ignore SSL Issues: Only for testing!
+
+PRO TIP: Test APIs in Postman first, then copy
+settings to n8n HTTP Request node</div>
+            </div>
+
+            <div class="phase">
+                <strong>2. Webhook Node (Receive External Data)</strong>
+                <div class="code">USE: Trigger workflows from external services
+────────────────────────────────────────────────
+BASIC WEBHOOK:
+HTTP Method: POST (or GET for simple triggers)
+Path: my-webhook-endpoint
+Response Code: 200
+Response Data: Success
+
+ACCESS WEBHOOK DATA:
+Headers: {{ $webhook.headers['content-type'] }}
+Query params: {{ $webhook.query.param_name }}
+Body data: {{ $json.fieldName }}
+
+WEBHOOK URL FORMAT:
+Test: https://your-instance.com/webhook-test/my-webhook-endpoint
+Production: https://your-instance.com/webhook/my-webhook-endpoint
+
+VALIDATE WEBHOOK:
+Add Function node after webhook:
+if (!$json.api_key || $json.api_key !== 'your_secret') {
+  throw new Error('Unauthorized');
+}
+return $input.item;
+
+RESPOND WITH DATA:
+Enable "Respond to Webhook"
+Response Body:
+{
+  "status": "received",
+  "id": "{{ $json.recordId }}",
+  "message": "Processing started"
+}
+
+WEBHOOK SECURITY:
+1. Use random path names (not /webhook/contact-form)
+2. Validate signatures (Stripe, Shopify, etc.)
+3. Check API keys or tokens
+4. Whitelist IP addresses if possible
+
+TESTING WEBHOOKS:
+• Use webhook.site to inspect payloads
+• Use curl to test:
+  curl -X POST https://your-url/webhook/test \
+    -H "Content-Type: application/json" \
+    -d '{"test": "data"}'</div>
+            </div>
+
+            <div class="phase">
+                <strong>3. Code Node (JavaScript Power)</strong>
+                <div class="code">USE: Custom logic, data transformation, calculations
+────────────────────────────────────────────────
+BASIC STRUCTURE:
+// Process all items
+for (const item of $input.all()) {
+  // Your logic here
+  item.json.newField = 'value';
+}
+return $input.all();
+
+TRANSFORM SINGLE ITEM:
+const item = $input.item;
+
+// Add calculated field
+item.json.totalPrice = item.json.quantity * item.json.price;
+
+// Format date
+item.json.formattedDate = new Date(item.json.date)
+  .toISOString()
+  .split('T')[0];
+
+return item;
+
+FILTER ITEMS:
+return $input.all().filter(item => {
+  return item.json.status === 'active' && 
+         item.json.amount > 100;
+});
+
+MAP/TRANSFORM ARRAY:
+return $input.all().map(item => {
+  return {
+    json: {
+      id: item.json.id,
+      fullName: `${item.json.first} ${item.json.last}`,
+      email: item.json.email.toLowerCase(),
+      tags: item.json.tags.join(',')
+    }
+  };
+});
+
+AGGREGATE DATA:
+const total = $input.all().reduce((sum, item) => {
+  return sum + item.json.amount;
+}, 0);
+
+return [{
+  json: {
+    totalAmount: total,
+    itemCount: $input.all().length,
+    average: total / $input.all().length
+  }
+}];
+
+API CALLS IN CODE:
+const response = await $http.get('https://api.example.com/data', {
+  headers: {
+    'Authorization': 'Bearer ' + $env.API_KEY
+  }
+});
+
+return [{json: response.data}];
+
+ERROR HANDLING:
+try {
+  const result = someDangerousOperation();
+  return [{json: {result}}];
+} catch (error) {
+  return [{json: {error: error.message, status: 'failed'}}];
+}
+
+AVAILABLE LIBRARIES:
+• lodash: _.uniq(), _.groupBy(), etc.
+• moment: moment().format('YYYY-MM-DD')
+• axios: Advanced HTTP requests
+• crypto: Hashing, encryption</div>
+            </div>
+
+            <div class="phase">
+                <strong>4. Set Node (Organize Data)</strong>
+                <div class="code">USE: Add/modify/remove fields, clean up data structure
+────────────────────────────────────────────────
+ADD FIELDS:
+Mode: Add
+Fields:
+  status = "new"
+  processedAt = {{ $now.toISO() }}
+  source = "form_submission"
+
+RENAME FIELDS:
+Mode: Remove Other Fields
+Keep Only:
+  customerName = {{ $json.full_name }}
+  email = {{ $json.email_address }}
+  orderTotal = {{ $json.total_amount }}
+
+COMBINE FIELDS:
+fullAddress = {{ $json.street }}, {{ $json.city }}, {{ $json.zip }}
+displayName = {{ $json.firstName }} {{ $json.lastName }}
+
+CONDITIONAL FIELD:
+priority = {{ $json.amount > 1000 ? 'high' : 'normal' }}
+status = {{ $json.paid ? 'completed' : 'pending' }}
+
+NESTED DATA:
+customer.name = {{ $json.name }}
+customer.email = {{ $json.email }}
+order.id = {{ $json.orderId }}
+order.total = {{ $json.total }}
+
+PRO TIP: Use Set node to standardize data before
+sending to other apps. Makes workflows more reliable.</div>
+            </div>
+
+            <div class="phase">
+                <strong>5. IF Node (Conditional Logic)</strong>
+                <div class="code">USE: Route data based on conditions
+────────────────────────────────────────────────
+BASIC CONDITION:
+Conditions: Number
+Value 1: {{ $json.amount }}
+Operation: Larger Than
+Value 2: 100
+
+MULTIPLE CONDITIONS (AND):
+Condition 1: {{ $json.status }} equals "paid"
+Condition 2: {{ $json.amount }} > 50
+Combine: ALL conditions must be true
+
+MULTIPLE CONDITIONS (OR):
+Condition 1: {{ $json.type }} equals "urgent"
+Condition 2: {{ $json.priority }} equals "high"
+Combine: ANY condition can be true
+
+STRING MATCHING:
+{{ $json.email }} contains "@gmail.com"
+{{ $json.subject }} starts with "URGENT"
+{{ $json.name }} is not empty
+
+DATE CONDITIONS:
+{{ $json.created_at }} is after {{ $now.minus({days: 7}) }}
+{{ $json.expires }} is before {{ $now }}
+
+ARRAY/OBJECT CONDITIONS:
+{{ $json.tags.includes('premium') }}
+{{ $json.items.length > 0 }}
+{{ $json.metadata?.vip === true }}
+
+FALLBACK (FALSE BRANCH):
+Always connect FALSE branch!
+• Log to sheet: "Condition not met"
+• Send to different webhook
+• Skip processing (use NoOp node)
+
+PRO TIP: Test both TRUE and FALSE paths with 
+sample data to ensure logic works correctly.</div>
+            </div>
+
+            <div class="phase">
+                <strong>6. Switch Node (Multiple Routes)</strong>
+                <div class="code">USE: Route to different paths based on value
+────────────────────────────────────────────────
+MODE 1: RULES
+Rule 1: {{ $json.priority }} equals "high" → Output 1
+Rule 2: {{ $json.priority }} equals "medium" → Output 2
+Rule 3: {{ $json.priority }} equals "low" → Output 3
+Fallback: Output 4 (for anything else)
+
+MODE 2: EXPRESSION
+{{ $json.status }}
+
+Outputs:
+  0: "pending"
+  1: "processing"
+  2: "completed"
+  3: "failed"
+
+ROUTING BY AMOUNT:
+Rule 1: {{ $json.amount < 100 }} → Small order flow
+Rule 2: {{ $json.amount >= 100 && $json.amount < 1000 }} → Medium
+Rule 3: {{ $json.amount >= 1000 }} → Large order flow
+
+ROUTING BY EMAIL DOMAIN:
+{{ $json.email.split('@')[1] }}
+Outputs:
+  0: "gmail.com" → Personal email flow
+  1: "company.com" → Corporate flow
+  2: (fallback) → Other domains
+
+USE CASE: Different workflows for different
+customer types, product categories, or urgency levels.</div>
+            </div>
+
+            <div class="phase">
+                <strong>7. Merge Node (Combine Data)</strong>
+                <div class="code">USE: Join data from multiple sources
+────────────────────────────────────────────────
+MODE 1: APPEND
+Combines all items from Input 1 and Input 2
+Result: [items from 1] + [items from 2]
+
+USE: Collecting data from multiple API calls
+
+MODE 2: MERGE BY INDEX
+Merges items at same position
+Input 1: [{name: "John"}, {name: "Jane"}]
+Input 2: [{age: 30}, {age: 25}]
+Result: [{name: "John", age: 30}, {name: "Jane", age: 25}]
+
+USE: Adding enrichment data to existing records
+
+MODE 3: MERGE BY KEY
+Joins items that share a common field (like SQL JOIN)
+Input 1 Field: email
+Input 2 Field: email
+Result: Combined data where emails match
+
+Example:
+Input 1: [{email: "<a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="9cf6f3f4f2dcf9e4b2fff3f1">[email&#160;protected]</a>", name: "John"}]
+Input 2: [{email: "<a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="8ae0e5e2e4caeff2a4e9e5e7">[email&#160;protected]</a>", orderTotal: 500}]
+Result: [{email: "<a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="4b212423250b2e3365282426">[email&#160;protected]</a>", name: "John", orderTotal: 500}]
+
+MODE 4: MULTIPLEX
+Creates all combinations of Input 1 and Input 2
+Input 1: 2 items
+Input 2: 3 items
+Result: 6 items (2 × 3)
+
+USE: Generate combinations for testing
+
+COMMON WORKFLOW:
+1. Get customers from CRM (Input 1)
+2. Get orders from Shopify (Input 2)
+3. Merge by customer email
+4. Send combined data to reporting tool</div>
+            </div>
+
+            <div class="phase">
+                <strong>8. Split In Batches (Process Large Datasets)</strong>
+                <div class="code">USE: Avoid rate limits, process data in chunks
+────────────────────────────────────────────────
+BASIC SETUP:
+Batch Size: 10
+Options: Reset (process all batches)
+
+WORKFLOW STRUCTURE:
+[Get 1000 records] 
+    → [Split In Batches: 10]
+    → [HTTP Request to API]
+    → [Wait 1 second]
+    → Loop back to Split node
+
+This processes 10 items at a time, waits 1 second
+between batches, avoiding API rate limits.
+
+BATCH SIZE GUIDELINES:
+• API with rate limits: 5-20 items/batch
+• Database inserts: 50-100 items/batch
+• Email sending: 10-25 items/batch
+• File uploads: 1-5 items/batch
+
+WITH ERROR HANDLING:
+[Split In Batches]
+    → [Try] Set to "Continue On Fail"
+        → [HTTP Request]
+    → [Catch Errors]
+        → [Log failed batch to sheet]
+
+PROGRESS TRACKING:
+Add Set node in loop:
+batchNumber = {{ $itemIndex + 1 }}
+totalBatches = {{ Math.ceil($items().length / 10) }}
+progress = {{ Math.round(($itemIndex + 1) / Math.ceil($items().length / 10) * 100) }}%
+
+USE CASES:
+• Import 10,000 contacts to CRM
+• Process daily orders in chunks
+• Send bulk emails without spam flags
+• Sync inventory across platforms</div>
+            </div>
+
+            <div class="phase">
+                <strong>9. Schedule Trigger (Automated Timing)</strong>
+                <div class="code">USE: Run workflows automatically on schedule
+────────────────────────────────────────────────
+CRON EXPRESSION EXAMPLES:
+
+Every day at 9 AM:
+0 9 * * *
+
+Every Monday at 8 AM:
+0 8 * * 1
+
+Every hour:
+0 * * * *
+
+Every 15 minutes:
+*/15 * * * *
+
+Every weekday at 5 PM:
+0 17 * * 1-5
+
+First day of month at midnight:
+0 0 1 * *
+
+CRON FORMAT:
+┌─ Minute (0-59)
+│ ┌─ Hour (0-23)
+│ │ ┌─ Day of month (1-31)
+│ │ │ ┌─ Month (1-12)
+│ │ │ │ ┌─ Day of week (0-7, 0/7 = Sunday)
+│ │ │ │ │
+* * * * *
+
+COMMON SCHEDULES:
+Daily report: 0 8 * * *
+Weekly summary: 0 9 * * 1
+Monthly backup: 0 2 1 * *
+Every 30 min: */30 * * * *
+
+USE INTERVAL MODE:
+Simpler than cron for regular intervals
+Every 1 hour
+Every 6 hours
+Every 1 day
+
+TIMEZONE:
+Set in workflow settings
+Default: Server timezone
+Override: Specify in cron settings
+
+USE CASES:
+• Daily sales reports
+• Weekly data backups
+• Monthly invoice generation
+• Hourly inventory sync
+• Every 5 min: Check for new orders</div>
+            </div>
+
+            <div class="phase">
+                <strong>10. Wait Node (Add Delays)</strong>
+                <div class="code">USE: Pause workflow, avoid rate limits, schedule actions
+────────────────────────────────────────────────
+FIXED WAIT:
+Wait Time: 5 seconds/minutes/hours
+
+USE: Rate limiting between API calls
+[API Call 1] → [Wait 2 sec] → [API Call 2]
+
+WAIT UNTIL SPECIFIC TIME:
+Wait Until: 2026-02-10 09:00:00
+
+USE: Schedule follow-up at specific time
+[New lead] → [Wait until tomorrow 9 AM] → [Send email]
+
+WAIT FOR WEBHOOK:
+Limit Wait Time: 1 hour
+Resume On: Webhook received
+
+USE: Approval workflows
+[Create approval request]
+    → [Wait for webhook]
+    → [Process based on response]
+
+DYNAMIC WAIT (Expression):
+{{ $json.hours_to_wait * 3600 }}
+This waits X seconds (calculated from data)
+
+REAL EXAMPLES:
+
+Email Drip Campaign:
+[New subscriber]
+    → [Send welcome email]
+    → [Wait 2 days]
+    → [Send tips email]
+    → [Wait 5 days]
+    → [Send product email]
+
+Rate Limit Management:
+[Split in Batches: 5]
+    → [HTTP Request]
+    → [Wait 1 second]
+    → Loop back
+
+Follow-up Sequence:
+[New customer]
+    → [Wait 1 hour]
+    → [Send thank you]
+    → [Wait 24 hours]
+    → [Request review]
+
+PRO TIP: Long waits (days/weeks) work fine in 
+n8n. Use for nurture campaigns, renewals, etc.</div>
+            </div>
+
+            <h3>Workflow Design Patterns</h3>
+
+            <div class="phase">
+                <strong>Pattern 1: Trigger → Process → Notify</strong>
+                <div class="code">STRUCTURE:
+────────────────────────────────────────────────
+[Trigger] → [Process Data] → [Send Notification]
+
+EXAMPLE: New Form Submission
+────────────────────────────────────────────────
+[Webhook: Form Data]
+    ↓
+[Set: Clean & format data]
+    ↓
+[HTTP Request: Add to CRM]
+    ↓
+[Slack: Notify sales team]
+
+USE CASES:
+• Contact form → CRM → Slack
+• New order → Process payment → Email customer
+• Support ticket → Create in system → Alert team
+• File upload → Process → Confirm to user
+
+ERROR HANDLING:
+Add IF node after Process:
+  TRUE → Send success notification
+  FALSE → Send error alert to admin</div>
+            </div>
+
+            <div class="phase">
+                <strong>Pattern 2: Scheduled Report</strong>
+                <div class="code">STRUCTURE:
+────────────────────────────────────────────────
+[Schedule] → [Fetch Data] → [Transform] → [Deliver]
+
+EXAMPLE: Daily Sales Report
+────────────────────────────────────────────────
+[Schedule Trigger: Daily 8 AM]
+    ↓
+[HTTP Request: Get yesterday's orders from Shopify]
+    ↓
+[Code: Calculate totals, group by product]
+    ↓
+[Google Sheets: Write summary]
+    ↓
+[SendGrid: Email report to team]
+
+VARIATIONS:
+• Weekly analytics summary
+• Monthly financial report
+• Real-time dashboard updates (every 15 min)
+• Hourly inventory sync
+
+PRO TIP: Cache previous results to show
+week-over-week or month-over-month changes</div>
+            </div>
+
+            <div class="phase">
+                <strong>Pattern 3: Event-Driven Automation</strong>
+                <div class="code">STRUCTURE:
+────────────────────────────────────────────────
+[Webhook] → [Router] → [Multiple Actions]
+
+EXAMPLE: E-commerce Order Processing
+────────────────────────────────────────────────
+[Webhook: New Order]
+    ↓
+[Switch: By order type]
+    ↓
+├─ Physical product → [Shipstation] → [Tracking email]
+├─ Digital product → [Generate license] → [Delivery email]
+└─ Subscription → [Update subscription] → [Welcome sequence]
+    ↓
+[All paths] → [Update analytics dashboard]
+
+BENEFITS:
+• Single trigger, multiple outcomes
+• Efficient processing
+• Easy to add new order types
+
+OTHER USE CASES:
+• Lead routing by score/source
+• Customer support by issue type
+• Content publishing by category</div>
+            </div>
+
+            <div class="phase">
+                <strong>Pattern 4: Multi-Step Approval Flow</strong>
+                <div class="code">STRUCTURE:
+────────────────────────────────────────────────
+[Request] → [Notify Approver] → [Wait] → [Action]
+
+EXAMPLE: Expense Approval
+────────────────────────────────────────────────
+[Webhook: Expense submitted]
+    ↓
+[Set: Generate approval ID]
+    ↓
+[Slack: Send to manager with Approve/Reject buttons]
+    ↓
+[Wait: For webhook response, 48 hour timeout]
+    ↓
+[IF: Approved?]
+    ├─ TRUE → [Update accounting] → [Notify employee]
+    └─ FALSE → [Log rejection] → [Notify employee]
+
+APPROVAL BUTTONS IN SLACK:
+{
+  "blocks": [{
+    "type": "section",
+    "text": {"type": "mrkdwn", "text": "Expense: $500"}
+  }, {
+    "type": "actions",
+    "elements": [
+      {"type": "button", "text": "Approve", "value": "approve"},
+      {"type": "button", "text": "Reject", "value": "reject"}
+    ]
+  }]
+}
+
+VARIATIONS:
+• Purchase order approval
+• Content review workflow
+• Time-off requests
+• Budget approvals</div>
+            </div>
+
+            <div class="phase">
+                <strong>Pattern 5: Data Sync Between Systems</strong>
+                <div class="code">STRUCTURE:
+────────────────────────────────────────────────
+[Schedule] → [Get from Source] → [Compare] → [Update Dest]
+
+EXAMPLE: Two-Way CRM Sync
+────────────────────────────────────────────────
+[Schedule: Every 15 minutes]
+    ↓
+[HTTP: Get HubSpot contacts updated since last run]
+    ↓
+[Loop through contacts]
+    ↓
+    [HTTP: Search for contact in Salesforce by email]
+        ↓
+        [IF: Contact exists?]
+        ├─ TRUE → [Update Salesforce contact]
+        └─ FALSE → [Create new Salesforce contact]
+    ↓
+[Store last sync timestamp]
+
+SYNC STRATEGIES:
+• One-way: Source → Destination
+• Two-way: Keep both systems in sync
+• Master-slave: One system is authoritative
+• Conflict resolution: Newest wins / manual review
+
+OPTIMIZATION:
+• Only sync changed records (use timestamps)
+• Batch updates when possible
+• Handle duplicates gracefully
+• Log sync errors for review</div>
+            </div>
+
+            <div class="phase">
+                <strong>Pattern 6: Error Recovery & Retry</strong>
+                <div class="code">STRUCTURE:
+────────────────────────────────────────────────
+[Action] → [Check Success] → [Retry or Alert]
+
+EXAMPLE: API Call with Retry
+────────────────────────────────────────────────
+[Webhook: Data to process]
+    ↓
+[HTTP Request: Call external API]
+  Settings: 
+    - Continue On Fail: TRUE
+    - Retry On Fail: 3 times
+    - Retry Wait: 5 seconds
+    ↓
+[IF: Request succeeded?]
+├─ TRUE → [Process response] → [Success notification]
+└─ FALSE → [Log to error sheet] → [Alert admin]
+
+ADVANCED ERROR HANDLING:
+[Try]
+    [HTTP Request 1]
+        ↓
+        [HTTP Request 2]
+[Catch]
+    ↓
+    [Code: Analyze error type]
+        ↓
+        [Switch: By error code]
+        ├─ 429 → [Wait 60 sec] → [Retry]
+        ├─ 500 → [Alert ops team]
+        └─ Other → [Log and continue]
+
+RETRY STRATEGIES:
+• Exponential backoff: 1s, 2s, 4s, 8s
+• Circuit breaker: Stop after X failures
+• Dead letter queue: Store failed items
+• Manual intervention: Alert human for review</div>
+            </div>
+
+            <h3>Data Transformation Cookbook</h3>
+
+            <div class="phase">
+                <strong>JSON Manipulation</strong>
+                <div class="code">EXTRACT NESTED DATA:
+{{ $json.user.profile.email }}
+{{ $json.order.items[0].name }}
+
+SAFE NAVIGATION (avoid errors):
+{{ $json.user?.profile?.email ?? 'no-email' }}
+
+PARSE JSON STRING:
+{{ JSON.parse($json.jsonString) }}
+
+STRINGIFY OBJECT:
+{{ JSON.stringify($json.data) }}
+{{ JSON.stringify($json.data, null, 2) }} // Pretty print
+
+ACCESS DYNAMIC KEY:
+{{ $json[$json.fieldName] }}
+{{ $json['product_' + $json.id] }}
+
+MERGE OBJECTS:
+{{ Object.assign({}, $json.obj1, $json.obj2) }}
+{{ {...$json.obj1, ...$json.obj2} }} // Spread syntax</div>
+            </div>
+
+            <div class="phase">
+                <strong>Array Operations</strong>
+                <div class="code">GET ARRAY LENGTH:
+{{ $json.items.length }}
+
+ACCESS BY INDEX:
+{{ $json.items[0] }}
+{{ $json.items[$json.items.length - 1] }} // Last item
+
+MAP (transform each item):
+{{ $json.products.map(p => p.name) }}
+{{ $json.users.map(u => u.email.toLowerCase()) }}
+
+FILTER:
+{{ $json.orders.filter(o => o.total > 100) }}
+{{ $json.items.filter(i => i.status === 'active') }}
+
+FIND FIRST MATCH:
+{{ $json.users.find(u => u.email === '<a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="522637212612372a333f223e377c313d3f">[email&#160;protected]</a>') }}
+
+REDUCE (sum, aggregate):
+{{ $json.orders.reduce((sum, o) => sum + o.total, 0) }}
+
+SORT:
+{{ $json.items.sort((a, b) => b.price - a.price) }}
+
+JOIN ARRAY TO STRING:
+{{ $json.tags.join(', ') }}
+{{ $json.names.join(' | ') }}
+
+SPLIT STRING TO ARRAY:
+{{ $json.csv.split(',') }}
+{{ $json.text.split('\n') }}
+
+UNIQUE VALUES:
+{{ [...new Set($json.tags)] }}
+
+FLATTEN NESTED ARRAYS:
+{{ $json.arrays.flat() }}
+{{ $json.deepArrays.flat(2) }} // Flatten 2 levels</div>
+            </div>
+
+            <div class="phase">
+                <strong>String Manipulation</strong>
+                <div class="code">CHANGE CASE:
+{{ $json.text.toLowerCase() }}
+{{ $json.text.toUpperCase() }}
+{{ $json.name.charAt(0).toUpperCase() + $json.name.slice(1) }} // Capitalize
+
+TRIM WHITESPACE:
+{{ $json.text.trim() }}
+{{ $json.text.trimStart() }}
+{{ $json.text.trimEnd() }}
+
+REPLACE TEXT:
+{{ $json.text.replace('old', 'new') }}
+{{ $json.text.replaceAll('old', 'new') }}
+
+CHECK IF CONTAINS:
+{{ $json.email.includes('@gmail.com') }}
+{{ $json.text.startsWith('Hello') }}
+{{ $json.text.endsWith('!') }}
+
+SUBSTRING:
+{{ $json.text.substring(0, 10) }}
+{{ $json.text.slice(0, -3) }} // Remove last 3 chars
+
+SPLIT:
+{{ $json.fullName.split(' ')[0] }} // First name
+{{ $json.email.split('@')[1] }} // Domain
+
+PAD WITH ZEROS:
+{{ String($json.number).padStart(5, '0') }} // 00123
+
+TEMPLATE STRINGS:
+{{ `Hello ${$json.name}, your order #${$json.orderId} is ready!` }}
+
+MATCH PATTERN (Regex):
+{{ $json.text.match(/\d+/) }} // Find first number
+{{ $json.email.match(/^[^@]+/) }} // Extract before @</div>
+            </div>
+
+            <div class="phase">
+                <strong>Date & Time Operations</strong>
+                <div class="code">CURRENT DATE/TIME:
+{{ $now.toISO() }} // 2026-02-07T10:30:00.000Z
+{{ $now.toFormat('yyyy-MM-dd') }} // 2026-02-07
+{{ $now.toFormat('MM/dd/yyyy') }} // 02/07/2026
+{{ $now.toFormat('MMMM dd, yyyy') }} // February 07, 2026
+
+DATE ARITHMETIC:
+{{ $now.plus({days: 7}).toISO() }} // 1 week from now
+{{ $now.minus({hours: 2}).toISO() }} // 2 hours ago
+{{ $now.plus({months: 1, days: 5}).toISO() }}
+
+PARSE DATE STRING:
+{{ DateTime.fromISO($json.dateString) }}
+{{ DateTime.fromFormat($json.date, 'MM/dd/yyyy') }}
+{{ DateTime.fromMillis($json.timestamp) }}
+
+FORMAT OPTIONS:
+{{ $now.toFormat('HH:mm:ss') }} // 14:30:45
+{{ $now.toFormat('EEE, MMM dd') }} // Fri, Feb 07
+{{ $now.toFormat('t') }} // 2:30 PM
+
+TIMEZONE:
+{{ $now.setZone('America/New_York').toISO() }}
+{{ $now.toFormat('yyyy-MM-dd HH:mm ZZZZ') }}
+
+COMPARE DATES:
+{{ DateTime.fromISO($json.date) > $now }} // Is future?
+{{ $now.diff(DateTime.fromISO($json.startDate), 'days').days }}
+
+START/END OF PERIOD:
+{{ $now.startOf('month').toISO() }}
+{{ $now.endOf('week').toISO() }}
+{{ $now.startOf('day').toISO() }}</div>
+            </div>
+
+            <div class="phase">
+                <strong>Number Operations</strong>
+                <div class="code">PARSE STRING TO NUMBER:
+{{ parseFloat($json.price) }}
+{{ parseInt($json.count) }}
+{{ Number($json.value) }}
+
+MATH OPERATIONS:
+{{ $json.price * 1.2 }} // Add 20%
+{{ Math.round($json.value) }} // Round to integer
+{{ Math.ceil($json.value) }} // Round up
+{{ Math.floor($json.value) }} // Round down
+{{ $json.price.toFixed(2) }} // 2 decimal places: "19.99"
+
+MIN/MAX:
+{{ Math.min($json.a, $json.b, $json.c) }}
+{{ Math.max(...$json.numbers) }}
+
+RANDOM:
+{{ Math.random() }} // 0 to 1
+{{ Math.floor(Math.random() * 100) }} // 0 to 99
+{{ Math.floor(Math.random() * (max - min + 1)) + min }}
+
+PERCENTAGE:
+{{ ($json.part / $json.total * 100).toFixed(1) }}%
+
+CURRENCY FORMAT:
+{{ new Intl.NumberFormat('en-US', {
+  style: 'currency',
+  currency: 'USD'
+}).format($json.amount) }} // $1,234.56</div>
+            </div>
+
+            <div class="phase">
+                <strong>Conditional Transformations</strong>
+                <div class="code">TERNARY OPERATOR:
+{{ $json.amount > 100 ? 'high' : 'low' }}
+{{ $json.paid ? 'Completed' : 'Pending' }}
+
+NESTED TERNARY:
+{{ $json.score >= 90 ? 'A' : 
+   $json.score >= 80 ? 'B' : 
+   $json.score >= 70 ? 'C' : 'F' }}
+
+NULL COALESCING:
+{{ $json.nickname ?? $json.fullName }}
+{{ $json.customPrice ?? $json.defaultPrice ?? 0 }}
+
+LOGICAL AND/OR:
+{{ $json.firstName && $json.lastName }}
+{{ $json.mobile || $json.phone || 'No phone' }}
+
+SWITCH-LIKE:
+{{
+  $json.status === 'pending' ? 'In Progress' :
+  $json.status === 'shipped' ? 'On The Way' :
+  $json.status === 'delivered' ? 'Completed' :
+  'Unknown'
+}}
+
+TYPE CHECKING:
+{{ typeof $json.value === 'string' }}
+{{ Array.isArray($json.items) }}
+{{ $json.data !== null && $json.data !== undefined }}</div>
+            </div>
+
+            <h3>Authentication Methods Guide</h3>
+
+            <div class="phase">
+                <strong>1. API Key Authentication</strong>
+                <div class="code">WHAT: Simple token sent in header or query
+SECURITY: Low-Medium (token can be intercepted)
+USE WHEN: Internal APIs, simple integrations
+────────────────────────────────────────────────
+
+HEADER METHOD (Most Common):
+HTTP Request Node:
+Headers:
+  Authorization: Bearer YOUR_API_KEY
+  // or
+  X-API-Key: YOUR_API_KEY
+  // or custom header name
+
+QUERY PARAMETER METHOD:
+URL: https://api.example.com/data?api_key=YOUR_KEY
+
+BEST PRACTICES:
+• Store in n8n credentials (never hardcode)
+• Rotate keys periodically
+• Use different keys for dev/production
+• Monitor for unusual usage
+• Revoke compromised keys immediately
+
+CREATE CREDENTIAL IN n8n:
+1. Credentials → Add Credential
+2. Type: "Header Auth" or "API Key"
+3. Name: My API Key
+4. Value: your-actual-key-here
+5. Save
+
+USE IN NODE:
+HTTP Request → Authentication → Predefined Credential
+Select: My API Key</div>
+            </div>
+
+            <div class="phase">
+                <strong>2. OAuth 2.0 Authentication</strong>
+                <div class="code">WHAT: Secure authorization without sharing passwords
+SECURITY: High (tokens expire, can be revoked)
+USE WHEN: Google, Microsoft, Salesforce, HubSpot
+────────────────────────────────────────────────
+
+FLOW:
+1. User clicks "Connect"
+2. Redirected to service (Google, etc.)
+3. User approves access
+4. n8n receives access token
+5. Token used for API calls
+
+SETUP IN n8n:
+1. Get Client ID and Secret from service
+2. Create OAuth2 credential in n8n
+3. Set redirect URL in service
+4. Test connection
+
+EXAMPLE: Google Sheets OAuth
+────────────────────────────────────────────────
+In Google Cloud Console:
+1. Create OAuth client ID
+2. Add redirect: https://your-n8n.com/rest/oauth2-credential/callback
+3. Enable Google Sheets API
+
+In n8n:
+Credential Type: Google Sheets OAuth2 API
+Client ID: your-client-id
+Client Secret: your-client-secret
+Click "Connect my account"
+
+TOKEN REFRESH:
+OAuth tokens expire (usually 1 hour)
+n8n automatically refreshes using refresh token
+If refresh fails → re-authenticate
+
+SCOPES:
+Limit access to what you need:
+• Google: sheets.readonly vs sheets (read vs write)
+• Salesforce: api vs full
+• Always use minimum required scope</div>
+            </div>
+
+            <div class="phase">
+                <strong>3. Basic Authentication</strong>
+                <div class="code">WHAT: Username + password in Base64
+SECURITY: Low (unless over HTTPS)
+USE WHEN: Legacy APIs, internal tools
+────────────────────────────────────────────────
+
+HOW IT WORKS:
+Username: admin
+Password: secret123
+Encoded: YWRtaW46c2VjcmV0MTIz
+Header: Authorization: Basic YWRtaW46c2VjcmV0MTIz
+
+IN n8n:
+HTTP Request Node:
+Authentication: Basic Auth
+Username: admin
+Password: secret123
+
+n8n handles encoding automatically
+
+SECURITY TIPS:
+• ONLY use over HTTPS
+• Not recommended for public APIs
+• Consider API keys instead
+• Rotate passwords regularly</div>
+            </div>
+
+            <div class="phase">
+                <strong>4. JWT (JSON Web Token)</strong>
+                <div class="code">WHAT: Self-contained auth token with claims
+SECURITY: High (signed, can't be tampered)
+USE WHEN: Modern APIs, microservices
+────────────────────────────────────────────────
+
+JWT STRUCTURE:
+header.payload.signature
+
+Example:
+eyJhbGci... (header)
+.eyJ1c2VyX2lkIjoxMjM... (payload - your data)
+.SflKxwRJ... (signature - verification)
+
+GENERATE JWT IN n8n:
+Node: Code
+const jwt = require('jsonwebtoken');
+
+const token = jwt.sign(
+  { user_id: $json.userId, role: 'admin' }, // Payload
+  'your-secret-key', // Secret
+  { expiresIn: '1h' } // Options
+);
+
+return [{json: {token}}];
+
+USE JWT:
+HTTP Request:
+Headers:
+  Authorization: Bearer {{ $json.jwtToken }}
+
+VERIFY JWT:
+const jwt = require('jsonwebtoken');
+
+try {
+  const decoded = jwt.verify($json.token, 'your-secret-key');
+  return [{json: decoded}];
+} catch (error) {
+  throw new Error('Invalid token');
+}
+
+REFRESH TOKENS:
+Short-lived access token (15 min)
+Long-lived refresh token (7 days)
+Use refresh to get new access token</div>
+            </div>
+
+            <div class="phase">
+                <strong>5. Webhook Signatures (Verify Webhooks)</strong>
+                <div class="code">WHAT: Cryptographic proof webhook is authentic
+SECURITY: High (prevents spoofing)
+USE WHEN: Stripe, Shopify, GitHub webhooks
+────────────────────────────────────────────────
+
+WHY VERIFY:
+Without verification, anyone can send fake data
+to your webhook URL. Signatures prove authenticity.
+
+STRIPE EXAMPLE:
+────────────────────────────────────────────────
+Webhook Node (receive data)
+    ↓
+Function Node (verify signature):
+
+const crypto = require('crypto');
+
+const signature = $webhook.headers['stripe-signature'];
+const payload = $webhook.body;
+const secret = 'whsec_YOUR_WEBHOOK_SECRET';
+
+// Stripe signature format: t=timestamp,v1=signature
+const elements = signature.split(',');
+const timestamp = elements.find(e => e.startsWith('t=')).split('=')[1];
+const sig = elements.find(e => e.startsWith('v1=')).split('=')[1];
+
+const signedPayload = timestamp + '.' + JSON.stringify(payload);
+const expectedSig = crypto
+  .createHmac('sha256', secret)
+  .update(signedPayload)
+  .digest('hex');
+
+if (sig !== expectedSig) {
+  throw new Error('Invalid signature');
+}
+
+// Signature valid, continue processing
+return $input.item;
+
+SHOPIFY EXAMPLE:
+────────────────────────────────────────────────
+const crypto = require('crypto');
+
+const hmac = $webhook.headers['x-shopify-hmac-sha256'];
+const body = JSON.stringify($webhook.body);
+const secret = 'your-shopify-secret';
+
+const hash = crypto
+  .createHmac('sha256', secret)
+  .update(body)
+  .digest('base64');
+
+if (hash !== hmac) {
+  throw new Error('Invalid signature');
+}
+
+return $input.item;
+
+GENERAL PATTERN:
+1. Get signature from header
+2. Get signing secret from app settings
+3. Recreate signature using payload + secret
+4. Compare signatures
+5. Reject if mismatch</div>
+            </div>
+
+            <div class="warning">
+                <strong>Security Best Practices:</strong><br>
+                ❌ Never hardcode credentials in workflows<br>
+                ❌ Don't share API keys in screenshots/logs<br>
+                ❌ Don't use HTTP (unencrypted) for auth<br>
+                ✅ Use n8n credentials system<br>
+                ✅ Rotate keys every 90 days<br>
+                ✅ Use environment variables for secrets<br>
+                ✅ Implement rate limiting<br>
+                ✅ Monitor for unusual API activity<br>
+                ✅ Use webhook signatures when available
+            </div>
+
+            <div class="highlight">
+                <strong>Auth Method Decision Tree:</strong><br>
+                • Public API (Google, Stripe) → OAuth 2.0<br>
+                • Simple internal API → API Key<br>
+                • Legacy system → Basic Auth (over HTTPS)<br>
+                • Modern microservices → JWT<br>
+                • Receiving webhooks → Verify signatures<br>
+                • Custom app → OAuth 2.0 or API Key + signatures
+            </div>
+        </section>
+
+        <section id="reference">
+            <h2>Quick Reference</h2>
+            
+            <h3>Troubleshooting Guide</h3>
+            
+            <div class="phase">
+                <strong>Common Error Messages & Solutions</strong>
+                <div class="code">ERROR: "Cannot read property 'json' of undefined"
+────────────────────────────────────────────────
+CAUSE: Previous node returned no data or failed
+SOLUTION:
+1. Check previous node executed successfully
+2. Add IF node to handle empty results
+3. Use expression: {{ $json ?? {} }}
+4. Enable "Continue On Fail" in node settings</div>
+            </div>
+
+            <div class="phase">
+                <div class="code">ERROR: "401 Unauthorized" or "403 Forbidden"
+────────────────────────────────────────────────
+CAUSE: Invalid or expired API credentials
+SOLUTION:
+1. Re-authenticate in Credentials panel
+2. Check API key hasn't expired
+3. Verify correct permissions/scopes
+4. Test credentials with API testing tool
+5. Check if IP whitelist required</div>
+            </div>
+
+            <div class="phase">
+                <div class="code">ERROR: "429 Too Many Requests"
+────────────────────────────────────────────────
+CAUSE: Rate limit exceeded on API
+SOLUTION:
+1. Add "Wait" node between requests (1-5 seconds)
+2. Use "Split In Batches" node to process slowly
+3. Enable "Rate Limiting" in HTTP Request node
+4. Implement exponential backoff:
+   
+   Wait time: {{ $runIndex * 2 }} seconds
+   
+5. Contact API provider for higher limits</div>
+            </div>
+
+            <div class="phase">
+                <div class="code">ERROR: "Workflow execution timed out"
+────────────────────────────────────────────────
+CAUSE: Workflow took too long to complete
+SOLUTION:
+1. Cloud: Upgrade plan (5 min → 30 min timeout)
+2. Self-hosted: Increase timeout in .env:
+   
+   EXECUTIONS_TIMEOUT=3600
+   
+3. Break into smaller workflows using webhooks
+4. Use "Execute Workflow" node to chain
+5. Process in batches instead of all at once</div>
+            </div>
+
+            <div class="phase">
+                <div class="code">ERROR: "Expression error: Cannot read property..."
+────────────────────────────────────────────────
+CAUSE: Accessing non-existent data in expression
+SOLUTION:
+1. Check data structure in previous node
+2. Use safe navigation:
+   
+   {{ $json.data?.email ?? '<a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="8de3e2a0e8e0ece4e1cde8f5ece0fde1e8a3eee2e0">[email&#160;protected]</a>' }}
+   
+3. Add Function node to validate data:
+   
+   if (!$input.item.json.email) {
+     throw new Error('Email required');
+   }
+   return $input.item;</div>
+            </div>
+
+            <div class="phase">
+                <div class="code">ERROR: "Memory limit exceeded"
+────────────────────────────────────────────────
+CAUSE: Processing too much data at once
+SOLUTION:
+1. Use pagination in HTTP requests
+2. Split large datasets with "Split In Batches"
+3. Self-hosted: Increase Node.js memory:
+   
+   NODE_OPTIONS=--max-old-space-size=4096
+   
+4. Process incrementally (daily vs monthly)
+5. Filter unnecessary fields early</div>
+            </div>
+
+            <div class="phase">
+                <div class="code">ERROR: "Webhook not found" or "Workflow not active"
+────────────────────────────────────────────────
+CAUSE: Webhook deactivated or URL changed
+SOLUTION:
+1. Activate workflow (toggle switch)
+2. Check webhook URL hasn't changed
+3. In production mode, set:
+   
+   WEBHOOK_URL=https://yourdomain.com
+   
+4. Verify webhook node set to "Production"
+5. Test with webhook.site first</div>
+            </div>
+
+            <div class="phase">
+                <div class="code">ERROR: "SSL certificate error"
+────────────────────────────────────────────────
+CAUSE: Self-signed or expired SSL certificate
+SOLUTION:
+1. For testing only, disable SSL verification:
+   HTTP Request node → "Ignore SSL Issues"
+   
+2. Production: Get valid SSL from Let's Encrypt
+3. Update certificates in Docker/server
+4. Check certificate expiry date
+5. Use Cloudflare for SSL proxy</div>
+            </div>
+
+            <div class="phase">
+                <strong>Debugging Workflow Issues</strong>
+                <div class="code">STEP-BY-STEP DEBUGGING PROCESS:
+
+1. ISOLATE THE PROBLEM
+   • Click "Execute Node" on each node individually
+   • Check which node fails or returns unexpected data
+   • Review Input/Output tabs
+
+2. CHECK DATA FLOW
+   • Add "Set" node to log variables:
+     
+     Debug Data: {{ JSON.stringify($json, null, 2) }}
+     
+   • Use "Edit Fields" node to preview transformations
+
+3. VALIDATE EXPRESSIONS
+   • Test in Expression editor (click fx icon)
+   • Check for typos: $json vs $input.item.json
+   • Verify array access: $json.items[0] vs $json.items
+
+4. TEST EXTERNAL CONNECTIONS
+   • Use Postman/Insomnia to test API directly
+   • Verify credentials work outside n8n
+   • Check API status page for outages
+
+5. REVIEW LOGS
+   • Self-hosted: Check Docker logs
+     
+     docker logs n8n
+     
+   • Look for error stack traces
+   • Enable debug logging:
+     
+     N8N_LOG_LEVEL=debug
+
+6. SIMPLIFY & REBUILD
+   • Remove complex logic temporarily
+   • Test with hardcoded data first
+   • Add complexity back step-by-step</div>
+            </div>
+
+            <div class="warning">
+                <strong>Common Beginner Mistakes:</strong><br>
+                ❌ Not activating workflows after editing<br>
+                ❌ Forgetting to save credentials<br>
+                ❌ Using test mode for production webhooks<br>
+                ❌ Not handling empty/null data<br>
+                ❌ Hardcoding values instead of using expressions<br>
+                ❌ Skipping error handling nodes
+            </div>
+
+            <h3>API Integration Library</h3>
+            
+            <div class="phase">
+                <strong>Google Sheets</strong>
+                <div class="code">USE CASE: Read/write spreadsheet data
+────────────────────────────────────────────────
+SETUP:
+1. Create Google Cloud OAuth credentials
+2. Enable Google Sheets API
+3. Add credentials to n8n
+
+COMMON OPERATIONS:
+
+READ DATA:
+Node: Google Sheets
+Operation: Read
+Range: Sheet1!A1:Z1000
+
+APPEND ROW:
+Node: Google Sheets  
+Operation: Append
+Values: {{ $json.name }}, {{ $json.email }}
+
+UPDATE ROW:
+Node: Google Sheets
+Operation: Update
+Row: {{ $json.rowNumber }}
+Values: Status: {{ $json.status }}
+
+EXAMPLE EXPRESSION (Find row):
+{{ $('Google Sheets').item.json.rowNumber }}</div>
+            </div>
+
+            <div class="phase">
+                <strong>Airtable</strong>
+                <div class="code">USE CASE: Flexible database/CRM
+────────────────────────────────────────────────
+SETUP:
+1. Get API key from airtable.com/account
+2. Find Base ID (starts with "app")
+3. Find Table name
+
+AUTHENTICATION:
+Type: API Key
+Key: keyXXXXXXXXXXXXXX
+
+COMMON OPERATIONS:
+
+CREATE RECORD:
+Node: Airtable
+Operation: Create
+Fields:
+  Name: {{ $json.name }}
+  Email: {{ $json.email }}
+  Status: "New Lead"
+
+SEARCH RECORDS:
+Node: Airtable
+Operation: Search
+Filter Formula: {Email} = '{{ $json.email }}'
+
+UPDATE RECORD:
+Node: Airtable
+Operation: Update
+Record ID: {{ $json.airtableId }}
+Fields: 
+  Status: "Contacted"
+
+WEBHOOK TRIGGER:
+Airtable → Automations → Webhook
+URL: Your n8n webhook URL</div>
+            </div>
+
+            <div class="phase">
+                <strong>Slack</strong>
+                <div class="code">USE CASE: Team notifications & chatbots
+────────────────────────────────────────────────
+SETUP:
+1. Create Slack app at api.slack.com/apps
+2. Add scopes: chat:write, channels:read
+3. Install to workspace
+4. Copy OAuth token
+
+AUTHENTICATION:
+Type: OAuth2
+Token: xoxb-your-token-here
+
+COMMON OPERATIONS:
+
+SEND MESSAGE:
+Node: Slack
+Operation: Send Message
+Channel: #general or C01ABC123XY
+Text: New lead: {{ $json.name }} ({{ $json.email }})
+
+MESSAGE WITH BLOCKS:
+{
+  "blocks": [
+    {
+      "type": "section",
+      "text": {
+        "type": "mrkdwn",
+        "text": "*New Lead*\nName: {{ $json.name }}"
+      }
+    },
+    {
+      "type": "actions",
+      "elements": [{
+        "type": "button",
+        "text": {"type": "plain_text", "text": "View"},
+        "url": "{{ $json.crmUrl }}"
+      }]
+    }
+  ]
+}
+
+UPLOAD FILE:
+Node: Slack
+Operation: Upload File
+File: {{ $binary.data }}
+Channel: #reports
+
+SLASH COMMAND WEBHOOK:
+Slack App → Slash Commands
+Request URL: Your n8n webhook URL
+Parse: {{ $json.text }} for command args</div>
+            </div>
+
+            <div class="phase">
+                <strong>Stripe</strong>
+                <div class="code">USE CASE: Payment processing automation
+────────────────────────────────────────────────
+SETUP:
+1. Get API key from Stripe Dashboard
+2. Use test key for development
+3. Switch to live key for production
+
+AUTHENTICATION:
+Type: API Key
+Key: sk_test_XXXX or sk_live_XXXX
+
+COMMON OPERATIONS:
+
+CREATE CUSTOMER:
+Node: HTTP Request
+Method: POST
+URL: https://api.stripe.com/v1/customers
+Headers:
+  Authorization: Bearer {{ $credentials.stripeApi.apiKey }}
+Body (Form):
+  email: {{ $json.email }}
+  name: {{ $json.name }}
+
+CREATE INVOICE:
+POST https://api.stripe.com/v1/invoices
+Body:
+  customer: {{ $json.stripeCustomerId }}
+  auto_advance: true
+
+WEBHOOK EVENTS:
+Stripe Dashboard → Webhooks → Add endpoint
+URL: Your n8n webhook URL
+Events: payment_intent.succeeded, customer.created
+
+VERIFY WEBHOOK:
+Node: Function
+Code:
+const crypto = require('crypto');
+const signature = $webhook.headers['stripe-signature'];
+// Verify signature logic here</div>
+            </div>
+
+            <div class="phase">
+                <strong>OpenAI / Claude</strong>
+                <div class="code">USE CASE: AI text generation, analysis
+────────────────────────────────────────────────
+OPENAI SETUP:
+1. Get API key from platform.openai.com
+2. Choose model: gpt-4o, gpt-4o-mini
+
+CLAUDE SETUP:
+1. Get API key from console.anthropic.com
+2. Model: claude-sonnet-4-20250514
+
+OPENAI REQUEST:
+Node: HTTP Request
+Method: POST
+URL: https://api.openai.com/v1/chat/completions
+Headers:
+  Authorization: Bearer {{ $credentials.openAi.apiKey }}
+  Content-Type: application/json
+Body:
+{
+  "model": "gpt-4o-mini",
+  "messages": [
+    {"role": "system", "content": "You are a helpful assistant"},
+    {"role": "user", "content": "{{ $json.prompt }}"}
+  ],
+  "temperature": 0.7
+}
+
+Extract response:
+{{ $json.choices[0].message.content }}
+
+CLAUDE REQUEST:
+Method: POST
+URL: https://api.anthropic.com/v1/messages
+Headers:
+  x-api-key: {{ $credentials.claude.apiKey }}
+  anthropic-version: 2023-06-01
+  Content-Type: application/json
+Body:
+{
+  "model": "claude-sonnet-4-20250514",
+  "max_tokens": 1024,
+  "messages": [
+    {"role": "user", "content": "{{ $json.prompt }}"}
+  ]
+}
+
+Extract response:
+{{ $json.content[0].text }}
+
+COMMON USE CASES:
+• Email response drafting
+• Content summarization
+• Sentiment analysis
+• Data extraction from text
+• Translation</div>
+            </div>
+
+            <div class="phase">
+                <strong>HubSpot</strong>
+                <div class="code">USE CASE: CRM automation
+────────────────────────────────────────────────
+SETUP:
+1. Create private app in HubSpot
+2. Grant scopes: crm.objects.contacts.write
+3. Copy access token
+
+AUTHENTICATION:
+Type: API Key
+Token: pat-na1-XXXXXXXX
+
+COMMON OPERATIONS:
+
+CREATE CONTACT:
+Node: HTTP Request
+Method: POST
+URL: https://api.hubapi.com/crm/v3/objects/contacts
+Headers:
+  Authorization: Bearer {{ $credentials.hubspot.apiKey }}
+Body:
+{
+  "properties": {
+    "email": "{{ $json.email }}",
+    "firstname": "{{ $json.firstName }}",
+    "lastname": "{{ $json.lastName }}",
+    "lifecyclestage": "lead"
+  }
+}
+
+SEARCH CONTACTS:
+POST https://api.hubapi.com/crm/v3/objects/contacts/search
+Body:
+{
+  "filterGroups": [{
+    "filters": [{
+      "propertyName": "email",
+      "operator": "EQ",
+      "value": "{{ $json.email }}"
+    }]
+  }]
+}
+
+UPDATE CONTACT:
+Method: PATCH
+URL: https://api.hubapi.com/crm/v3/objects/contacts/{{ $json.contactId }}
+Body:
+{
+  "properties": {
+    "lifecyclestage": "customer"
+  }
+}
+
+WEBHOOK TRIGGERS:
+HubSpot → Settings → Integrations → Webhooks
+Target URL: Your n8n webhook URL
+Events: contact.creation, deal.propertyChange</div>
+            </div>
+
+            <div class="phase">
+                <strong>SendGrid</strong>
+                <div class="code">USE CASE: Transactional emails
+────────────────────────────────────────────────
+SETUP:
+1. Get API key from app.sendgrid.com
+2. Verify sender email/domain
+3. Create email templates (optional)
+
+AUTHENTICATION:
+Type: API Key
+Key: SG.XXXXXXXXXXXX
+
+SEND EMAIL:
+Node: HTTP Request
+Method: POST
+URL: https://api.sendgrid.com/v3/mail/send
+Headers:
+  Authorization: Bearer {{ $credentials.sendgrid.apiKey }}
+  Content-Type: application/json
+Body:
+{
+  "personalizations": [{
+    "to": [{"email": "{{ $json.email }}"}],
+    "subject": "{{ $json.subject }}"
+  }],
+  "from": {"email": "<a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="3f51504d5a4f53467f46504a4d5b50525e5651115c5052">[email&#160;protected]</a>"},
+  "content": [{
+    "type": "text/html",
+    "value": "<p>{{ $json.message }}</p>"
+  }]
+}
+
+WITH TEMPLATE:
+{
+  "personalizations": [{
+    "to": [{"email": "{{ $json.email }}"}],
+    "dynamic_template_data": {
+      "name": "{{ $json.name }}",
+      "order_id": "{{ $json.orderId }}"
+    }
+  }],
+  "from": {"email": "<a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="0e617c6a6b7c7d4e77617b7c6a61636f6760206d6163">[email&#160;protected]</a>"},
+  "template_id": "d-xxxxxxxxxxxxxxxx"
+}
+
+TRACK EVENTS:
+SendGrid → Settings → Mail Settings → Event Webhook
+URL: Your n8n webhook URL
+Events: delivered, opened, clicked, bounced</div>
+            </div>
+
+            <div class="phase">
+                <strong>Shopify</strong>
+                <div class="code">USE CASE: E-commerce automation
+────────────────────────────────────────────────
+SETUP:
+1. Create custom app in Shopify admin
+2. Configure API scopes
+3. Install app and get access token
+
+AUTHENTICATION:
+Type: API Key
+Shop URL: yourstore.myshopify.com
+Access Token: shpat_XXXXXXXXX
+
+GET ORDERS:
+Node: HTTP Request
+Method: GET
+URL: https://{{ $credentials.shopify.shop }}/admin/api/2024-01/orders.json
+Headers:
+  X-Shopify-Access-Token: {{ $credentials.shopify.token }}
+Query:
+  status=any
+  limit=50
+
+CREATE PRODUCT:
+Method: POST
+URL: .../admin/api/2024-01/products.json
+Body:
+{
+  "product": {
+    "title": "{{ $json.title }}",
+    "body_html": "{{ $json.description }}",
+    "vendor": "{{ $json.vendor }}",
+    "product_type": "{{ $json.type }}",
+    "variants": [{
+      "price": "{{ $json.price }}",
+      "sku": "{{ $json.sku }}"
+    }]
+  }
+}
+
+UPDATE INVENTORY:
+Method: POST
+URL: .../admin/api/2024-01/inventory_levels/set.json
+Body:
+{
+  "location_id": {{ $json.locationId }},
+  "inventory_item_id": {{ $json.inventoryItemId }},
+  "available": {{ $json.quantity }}
+}
+
+WEBHOOKS:
+Shopify Admin → Settings → Notifications → Webhooks
+Topic: orders/create, products/update
+URL: Your n8n webhook URL</div>
+            </div>
+
+            <div class="phase">
+                <strong>Notion</strong>
+                <div class="code">USE CASE: Knowledge base, project management
+────────────────────────────────────────────────
+SETUP:
+1. Create integration at notion.so/my-integrations
+2. Share database with integration
+3. Copy integration token and database ID
+
+AUTHENTICATION:
+Type: OAuth2 or API Key
+Token: secret_XXXXXXXXXXXXXX
+
+CREATE PAGE:
+Node: HTTP Request
+Method: POST
+URL: https://api.notion.com/v1/pages
+Headers:
+  Authorization: Bearer {{ $credentials.notion.token }}
+  Notion-Version: 2022-06-28
+  Content-Type: application/json
+Body:
+{
+  "parent": {"database_id": "{{ $json.databaseId }}"},
+  "properties": {
+    "Name": {
+      "title": [{"text": {"content": "{{ $json.title }}"}}]
+    },
+    "Status": {
+      "select": {"name": "{{ $json.status }}"}
+    }
+  }
+}
+
+QUERY DATABASE:
+Method: POST
+URL: https://api.notion.com/v1/databases/{{ $json.databaseId }}/query
+Body:
+{
+  "filter": {
+    "property": "Status",
+    "select": {"equals": "In Progress"}
+  },
+  "sorts": [{
+    "property": "Created",
+    "direction": "descending"
+  }]
+}
+
+UPDATE PAGE:
+Method: PATCH
+URL: https://api.notion.com/v1/pages/{{ $json.pageId }}
+Body:
+{
+  "properties": {
+    "Status": {"select": {"name": "Done"}}
+  }
+}</div>
+            </div>
+
+            <div class="success">
+                <strong>API Testing Best Practices:</strong><br>
+                1. Test in Postman/Insomnia first<br>
+                2. Start with GET requests (read-only)<br>
+                3. Use API sandbox/test mode when available<br>
+                4. Store credentials securely in n8n<br>
+                5. Handle rate limits with Wait nodes<br>
+                6. Log requests for debugging<br>
+                7. Implement error handling for all API calls
+            </div>
+
+            <div class="phase">
+                <strong>Quick Expressions Reference</strong>
+                <div class="code">COMMON n8n EXPRESSIONS:
+
+Access current item:
+{{ $json.fieldName }}
+
+Access specific item by index:
+{{ $('NodeName').item.json.fieldName }}
+{{ $input.all()[0].json.fieldName }}
+
+Safe navigation (avoid errors):
+{{ $json.user?.email ?? 'no-email' }}
+
+Date formatting:
+{{ $now.toISO() }}
+{{ $now.minus({days: 7}).toFormat('yyyy-MM-dd') }}
+
+String operations:
+{{ $json.email.toLowerCase() }}
+{{ $json.name.trim() }}
+{{ $json.text.split(',')[0] }}
+
+Number operations:
+{{ $json.price * 1.2 }}
+{{ Math.round($json.value) }}
+{{ parseFloat($json.amount) }}
+
+Array operations:
+{{ $json.items.length }}
+{{ $json.items.map(i => i.name).join(', ') }}
+{{ $json.items.filter(i => i.status === 'active') }}
+
+Conditional:
+{{ $json.status === 'paid' ? 'Success' : 'Pending' }}
+
+Generate random:
+{{ Math.random() }}
+{{ Math.floor(Math.random() * 1000) }}
+
+Environment variables:
+{{ $env.API_KEY }}
+
+Workflow metadata:
+{{ $workflow.id }}
+{{ $workflow.name }}
+{{ $execution.id }}</div>
+            </div>
+
+            <div class="highlight">
+                <strong>Bookmark These Resources:</strong><br>
+                • n8n.io/docs - Official documentation<br>
+                • community.n8n.io - Forum with 50K+ posts<br>
+                • n8n.io/workflows - 1000+ community templates<br>
+                • webhook.site - Test webhooks instantly<br>
+                • requestbin.com - Inspect HTTP requests<br>
+                • jsonformatter.org - Validate JSON<br>
+                • crontab.guru - Build cron schedules<br>
+                • regex101.com - Test regex patterns
+            </div>
+        </section>
+
+        <section id="tips">
+            <h2>Pro Tips for Success</h2>
+            
+            <div class="success">
+                <strong>1. Document Everything</strong><br>
+                Create workflow diagrams, maintain version control, write clear handoff docs. Clients pay more for organized consultants.
+            </div>
+
+            <div class="success">
+                <strong>2. Learn to Scope Projects</strong><br>
+                Always do discovery calls. Estimate 30% more time than you think. Break complex projects into phases with milestones.
+            </div>
+
+            <div class="warning">
+                <strong>3. Avoid Common Mistakes</strong><br>
+                Don't promise what you can't deliver. Don't undercharge. Don't skip testing. Don't ignore error handling.
+            </div>
+
+            <div class="success">
+                <strong>4. Build Passive Income</strong><br>
+                Create workflow templates and sell on Gumroad, create n8n courses on Udemy, offer productized services (fixed-price packages).
+            </div>
+
+            <div class="success">
+                <strong>5. Stay Updated</strong><br>
+                n8n releases updates monthly. Follow changelog, test new nodes, join beta programs. AI integration is huge in 2026.
+            </div>
+
+            <h3>Quick Win Projects for Beginners</h3>
+            <ul>
+                <li><strong>Email Automation:</strong> Auto-respond, categorize, send to Slack</li>
+                <li><strong>Form to CRM:</strong> Google Forms → Airtable/HubSpot</li>
+                <li><strong>Social Media Scheduler:</strong> RSS → Twitter/LinkedIn</li>
+                <li><strong>Invoice Automation:</strong> Stripe → Invoice generator → Email</li>
+                <li><strong>Lead Enrichment:</strong> Form submit → Hunt
